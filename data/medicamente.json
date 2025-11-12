@@ -1,0 +1,245 @@
+{
+  "farmacie": {
+    "nume": "Farmacia Verde",
+    "adresa": "Str. Sănătății, Nr. 15, București",
+    "categorii": [
+      {
+        "id": "C001",
+        "nume": "Antibiotice",
+        "descriere": "Medicamente utilizate pentru tratarea infecțiilor bacteriene",
+        "restrictii": "Unele necesită prescripție medicală"
+      },
+      {
+        "id": "C002",
+        "nume": "Analgezice",
+        "descriere": "Medicamente pentru calmarea durerii",
+        "restrictii": "Anumite tipuri sunt cu prescripție"
+      },
+      {
+        "id": "C003",
+        "nume": "Antiinflamatoare",
+        "descriere": "Medicamente pentru reducerea inflamațiilor",
+        "restrictii": "Se recomandă consultarea medicului"
+      },
+      {
+        "id": "C004",
+        "nume": "Vitamine și suplimente",
+        "descriere": "Produse pentru completarea necesarului de vitamine și minerale",
+        "restrictii": "Nu necesită prescripție medicală"
+      },
+      {
+        "id": "C005",
+        "nume": "Dermatologice",
+        "descriere": "Produse pentru tratarea afecțiunilor pielii",
+        "restrictii": "Unele sunt cu prescripție medicală"
+      }
+    ],
+    "furnizori": [
+      {
+        "id": "F001",
+        "nume": "MediFarm",
+        "tara": "România",
+        "contact": {
+          "telefon": "0721123456",
+          "email": "comenzi@medifarm.ro",
+          "adresa": "Str. Industriei, Nr. 45, București"
+        },
+        "rating": 4.8
+      },
+      {
+        "id": "F002",
+        "nume": "PharmaPlus",
+        "tara": "Germania",
+        "contact": {
+          "telefon": "0722987654",
+          "email": "contact@pharmaplus.de",
+          "adresa": "Berliner Str. 78, Berlin"
+        },
+        "rating": 4.6
+      },
+      {
+        "id": "F003",
+        "nume": "BioPharm",
+        "tara": "Franța",
+        "contact": {
+          "telefon": "0723456789",
+          "email": "info@biopharm.fr",
+          "adresa": "Rue de Santé 23, Paris"
+        },
+        "rating": 4.9
+      }
+    ],
+    "medicamente": [
+      {
+        "id": "M001",
+        "denumire": "Amoxicilină",
+        "producator": "Antibiotice SA",
+        "forma_farmaceutica": "capsule",
+        "prescriptie_necesara": true,
+        "pret": {
+          "valoare": 25.5,
+          "moneda": "RON"
+        },
+        "stoc": {
+          "cantitate": 150,
+          "data_expirare": "2026-03-15",
+          "lot": "AMX45678"
+        },
+        "categorie_id": "C001",
+        "furnizor_id": "F001"
+      },
+      {
+        "id": "M002",
+        "denumire": "Paracetamol",
+        "producator": "Zentiva",
+        "forma_farmaceutica": "comprimate",
+        "prescriptie_necesara": false,
+        "pret": {
+          "valoare": 15.75,
+          "moneda": "RON"
+        },
+        "stoc": {
+          "cantitate": 250,
+          "data_expirare": "2026-06-20",
+          "lot": "PCM78932"
+        },
+        "categorie_id": "C002",
+        "furnizor_id": "F001"
+      },
+      {
+        "id": "M003",
+        "denumire": "Diclofenac",
+        "producator": "Terapia",
+        "forma_farmaceutica": "gel",
+        "prescriptie_necesara": false,
+        "pret": {
+          "valoare": 18.9,
+          "moneda": "RON"
+        },
+        "stoc": {
+          "cantitate": 75,
+          "data_expirare": "2025-11-10",
+          "lot": "DCF12345"
+        },
+        "categorie_id": "C003",
+        "furnizor_id": "F002"
+      },
+      {
+        "id": "M004",
+        "denumire": "Vitamina C",
+        "producator": "Bayer",
+        "forma_farmaceutica": "comprimate efervescente",
+        "prescriptie_necesara": false,
+        "pret": {
+          "valoare": 22.3,
+          "moneda": "RON"
+        },
+        "stoc": {
+          "cantitate": 180,
+          "data_expirare": "2026-08-05",
+          "lot": "VTC98765"
+        },
+        "categorie_id": "C004",
+        "furnizor_id": "F003"
+      },
+      {
+        "id": "M005",
+        "denumire": "Dexametazonă",
+        "producator": "GSK",
+        "forma_farmaceutica": "cremă",
+        "prescriptie_necesara": true,
+        "pret": {
+          "valoare": 35.8,
+          "moneda": "RON"
+        },
+        "stoc": {
+          "cantitate": 60,
+          "data_expirare": "2025-09-30",
+          "lot": "DXM56789"
+        },
+        "categorie_id": "C005",
+        "furnizor_id": "F002"
+      },
+      {
+        "id": "M006",
+        "denumire": "Azitromicină",
+        "producator": "Sandoz",
+        "forma_farmaceutica": "comprimate",
+        "prescriptie_necesara": true,
+        "pret": {
+          "valoare": 28.9,
+          "moneda": "RON"
+        },
+        "stoc": {
+          "cantitate": 90,
+          "data_expirare": "2026-02-15",
+          "lot": "AZT34567"
+        },
+        "categorie_id": "C001",
+        "furnizor_id": "F003"
+      },
+      {
+        "id": "M007",
+        "denumire": "Ibuprofen",
+        "producator": "Pfizer",
+        "forma_farmaceutica": "comprimate",
+        "prescriptie_necesara": false,
+        "pret": {
+          "valoare": 19.75,
+          "moneda": "RON"
+        },
+        "stoc": {
+          "cantitate": 200,
+          "data_expirare": "2026-05-10",
+          "lot": "IBP23456"
+        },
+        "categorie_id": "C002",
+        "furnizor_id": "F001"
+      }
+    ],
+    "inventare": [
+      {
+        "id": "I001",
+        "data": "2025-01-15",
+        "responsabil": "Maria Popescu",
+        "medicamente_verificate": [
+          {
+            "medicament_id": "M001",
+            "cantitate_fizica": 148,
+            "cantitate_sistem": 150,
+            "diferenta": -2,
+            "observatii": "Deteriorare ambalaj"
+          },
+          {
+            "medicament_id": "M002",
+            "cantitate_fizica": 250,
+            "cantitate_sistem": 250,
+            "diferenta": 0,
+            "observatii": "Stoc corect"
+          }
+        ]
+      },
+      {
+        "id": "I002",
+        "data": "2025-02-20",
+        "responsabil": "Ion Ionescu",
+        "medicamente_verificate": [
+          {
+            "medicament_id": "M003",
+            "cantitate_fizica": 74,
+            "cantitate_sistem": 75,
+            "diferenta": -1,
+            "observatii": "Posibilă eroare de înregistrare"
+          },
+          {
+            "medicament_id": "M004",
+            "cantitate_fizica": 180,
+            "cantitate_sistem": 180,
+            "diferenta": 0,
+            "observatii": "Stoc corect"
+          }
+        ]
+      }
+    ]
+  }
+}

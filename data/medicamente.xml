@@ -1,0 +1,212 @@
+<?xml version='1.0' encoding='utf-8'?>
+<farmacie nume="Farmacia Verde" adresa="Str. Sănătății, Nr. 15, București">
+  <categorii>
+    <categorie id="C001" nume="Antibiotice">
+      <descriere>Medicamente utilizate pentru tratarea infecțiilor bacteriene</descriere>
+      <restrictii>Unele necesită prescripție medicală</restrictii>
+    </categorie>
+    <categorie id="C002" nume="Analgezice">
+      <descriere>Medicamente pentru calmarea durerii</descriere>
+      <restrictii>Anumite tipuri sunt cu prescripție</restrictii>
+    </categorie>
+    <categorie id="C003" nume="Antiinflamatoare">
+      <descriere>Medicamente pentru reducerea inflamațiilor</descriere>
+      <restrictii>Se recomandă consultarea medicului</restrictii>
+    </categorie>
+    <categorie id="C004" nume="Vitamine și suplimente">
+      <descriere>Produse pentru completarea necesarului de vitamine și minerale</descriere>
+      <restrictii>Nu necesită prescripție medicală</restrictii>
+    </categorie>
+    <categorie id="C005" nume="Dermatologice">
+      <descriere>Produse pentru tratarea afecțiunilor pielii</descriere>
+      <restrictii>Unele sunt cu prescripție medicală</restrictii>
+    </categorie>
+  </categorii>
+  <furnizori>
+    <furnizor id="F001" nume="MediFarm" tara="România">
+      <contact>
+        <telefon>0721123456</telefon>
+        <email>comenzi@medifarm.ro</email>
+        <adresa>Str. Industriei, Nr. 45, București</adresa>
+      </contact>
+      <rating>4.8</rating>
+    </furnizor>
+    <furnizor id="F002" nume="PharmaPlus" tara="Germania">
+      <contact>
+        <telefon>0722987654</telefon>
+        <email>contact@pharmaplus.de</email>
+        <adresa>Berliner Str. 78, Berlin</adresa>
+      </contact>
+      <rating>4.6</rating>
+    </furnizor>
+    <furnizor id="F003" nume="BioPharm" tara="Franța">
+      <contact>
+        <telefon>0723456789</telefon>
+        <email>info@biopharm.fr</email>
+        <adresa>Rue de Santé 23, Paris</adresa>
+      </contact>
+      <rating>4.9</rating>
+    </furnizor>
+  </furnizori>
+  <medicamente>
+    <medicament id="M001" categorie_id="C001">
+      <denumire>Amoxicilină</denumire>
+      <producator>Antibiotice SA</producator>
+      <forma_farmaceutica>capsule</forma_farmaceutica>
+      <prescriptie_necesara>true</prescriptie_necesara>
+      <pret moneda="RON">25.50</pret>
+      <stoc>
+        <cantitate>150</cantitate>
+        <data_expirare>2026-03-15</data_expirare>
+        <lot>AMX45678</lot>
+      </stoc>
+      <furnizor_id>F001</furnizor_id>
+    </medicament>
+    <medicament id="M002" categorie_id="C002">
+      <denumire>Paracetamol</denumire>
+      <producator>Zentiva</producator>
+      <forma_farmaceutica>comprimate</forma_farmaceutica>
+      <prescriptie_necesara>false</prescriptie_necesara>
+      <pret moneda="RON">15.75</pret>
+      <stoc>
+        <cantitate>250</cantitate>
+        <data_expirare>2026-06-20</data_expirare>
+        <lot>PCM78932</lot>
+      </stoc>
+      <furnizor_id>F001</furnizor_id>
+    </medicament>
+    <medicament id="M003" categorie_id="C003">
+      <denumire>Diclofenac</denumire>
+      <producator>Terapia</producator>
+      <forma_farmaceutica>gel</forma_farmaceutica>
+      <prescriptie_necesara>false</prescriptie_necesara>
+      <pret moneda="RON">18.90</pret>
+      <stoc>
+        <cantitate>75</cantitate>
+        <data_expirare>2025-11-10</data_expirare>
+        <lot>DCF12345</lot>
+      </stoc>
+      <furnizor_id>F002</furnizor_id>
+    </medicament>
+    <medicament id="M004" categorie_id="C004">
+      <denumire>Vitamina C</denumire>
+      <producator>Bayer</producator>
+      <forma_farmaceutica>comprimate efervescente</forma_farmaceutica>
+      <prescriptie_necesara>false</prescriptie_necesara>
+      <pret moneda="RON">22.30</pret>
+      <stoc>
+        <cantitate>180</cantitate>
+        <data_expirare>2026-08-05</data_expirare>
+        <lot>VTC98765</lot>
+      </stoc>
+      <furnizor_id>F003</furnizor_id>
+    </medicament>
+    <medicament id="M005" categorie_id="C005">
+      <denumire>Dexametazonă</denumire>
+      <producator>GSK</producator>
+      <forma_farmaceutica>cremă</forma_farmaceutica>
+      <prescriptie_necesara>true</prescriptie_necesara>
+      <pret moneda="RON">35.80</pret>
+      <stoc>
+        <cantitate>60</cantitate>
+        <data_expirare>2025-09-30</data_expirare>
+        <lot>DXM56789</lot>
+      </stoc>
+      <furnizor_id>F002</furnizor_id>
+    </medicament>
+    <medicament id="M006" categorie_id="C001">
+      <denumire>Azitromicină</denumire>
+      <producator>Sandoz</producator>
+      <forma_farmaceutica>comprimate</forma_farmaceutica>
+      <prescriptie_necesara>true</prescriptie_necesara>
+      <pret moneda="RON">28.90</pret>
+      <stoc>
+        <cantitate>90</cantitate>
+        <data_expirare>2026-02-15</data_expirare>
+        <lot>AZT34567</lot>
+      </stoc>
+      <furnizor_id>F003</furnizor_id>
+    </medicament>
+    <medicament id="M007" categorie_id="C002">
+      <denumire>Ibuprofen</denumire>
+      <producator>Pfizer</producator>
+      <forma_farmaceutica>comprimate</forma_farmaceutica>
+      <prescriptie_necesara>false</prescriptie_necesara>
+      <pret moneda="RON">19.75</pret>
+      <stoc>
+        <cantitate>200</cantitate>
+        <data_expirare>2026-05-10</data_expirare>
+        <lot>IBP23456</lot>
+      </stoc>
+      <furnizor_id>F001</furnizor_id>
+    </medicament>
+    <medicament id="M008" categorie_id="C005">
+      <denumire>Hidrocortizon</denumire>
+      <producator>Johnson and Johnson</producator>
+      <forma_farmaceutica>unguent</forma_farmaceutica>
+      <prescriptie_necesara>false</prescriptie_necesara>
+      <pret moneda="RON">19.50</pret>
+      <stoc>
+        <cantitate>85</cantitate>
+        <data_expirare>2025-12-20</data_expirare>
+        <lot>HCT67890</lot>
+      </stoc>
+      <furnizor_id>F002</furnizor_id>
+    </medicament>
+    <medicament id="M009" categorie_id="C004">
+      <denumire>Magneziu + B6</denumire>
+      <producator>Spektrum</producator>
+      <forma_farmaceutica>comprimate</forma_farmaceutica>
+      <prescriptie_necesara>false</prescriptie_necesara>
+      <pret moneda="RON">24.60</pret>
+      <stoc>
+        <cantitate>120</cantitate>
+        <data_expirare>2026-09-15</data_expirare>
+        <lot>MGB12345</lot>
+      </stoc>
+      <furnizor_id>F001</furnizor_id>
+    </medicament>
+  </medicamente>
+  <inventare>
+    <inventar id="INV001" data="2025-04-15" responsabil="Maria Popescu">
+      <medicament_verificat id="M001">
+        <cantitate_fizica>148</cantitate_fizica>
+        <cantitate_sistem>150</cantitate_sistem>
+        <diferenta>-2</diferenta>
+        <observatii>Posibile erori la eliberare</observatii>
+      </medicament_verificat>
+      <medicament_verificat id="M002">
+        <cantitate_fizica>250</cantitate_fizica>
+        <cantitate_sistem>250</cantitate_sistem>
+        <diferenta>0</diferenta>
+        <observatii>Stoc corect</observatii>
+      </medicament_verificat>
+      <medicament_verificat id="M003">
+        <cantitate_fizica>74</cantitate_fizica>
+        <cantitate_sistem>75</cantitate_sistem>
+        <diferenta>-1</diferenta>
+        <observatii>Diferență minoră</observatii>
+      </medicament_verificat>
+    </inventar>
+    <inventar id="INV002" data="2025-05-01" responsabil="Ion Dumitrescu">
+      <medicament_verificat id="M004">
+        <cantitate_fizica>180</cantitate_fizica>
+        <cantitate_sistem>180</cantitate_sistem>
+        <diferenta>0</diferenta>
+        <observatii>Stoc corect</observatii>
+      </medicament_verificat>
+      <medicament_verificat id="M005">
+        <cantitate_fizica>58</cantitate_fizica>
+        <cantitate_sistem>60</cantitate_sistem>
+        <diferenta>-2</diferenta>
+        <observatii>Două unități lipsesc</observatii>
+      </medicament_verificat>
+      <medicament_verificat id="M006">
+        <cantitate_fizica>90</cantitate_fizica>
+        <cantitate_sistem>90</cantitate_sistem>
+        <diferenta>0</diferenta>
+        <observatii>Stoc corect</observatii>
+      </medicament_verificat>
+    </inventar>
+  </inventare>
+</farmacie>

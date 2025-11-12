@@ -1,0 +1,138 @@
+{
+  "$schema": "http://json-schema.org/draft-07/schema#",
+  "title": "Schema pentru stocul de medicamente dintr-o farmacie",
+  "type": "object",
+  "required": ["farmacie"],
+  "properties": {
+    "farmacie": {
+      "type": "object",
+      "required": ["nume", "adresa", "categorii", "furnizori", "medicamente", "inventare"],
+      "properties": {
+        "nume": { "type": "string" },
+        "adresa": { "type": "string" },
+        "categorii": {
+          "type": "array",
+          "items": { "$ref": "#/definitions/categorie" },
+          "minItems": 1
+        },
+        "furnizori": {
+          "type": "array",
+          "items": { "$ref": "#/definitions/furnizor" },
+          "minItems": 1
+        },
+        "medicamente": {
+          "type": "array",
+          "items": { "$ref": "#/definitions/medicament" },
+          "minItems": 1
+        },
+        "inventare": {
+          "type": "array",
+          "items": { "$ref": "#/definitions/inventar" },
+          "minItems": 0
+        }
+      }
+    }
+  },
+  "definitions": {
+    "categorie": {
+      "type": "object",
+      "required": ["id", "nume", "descriere", "restrictii"],
+      "properties": {
+        "id": { "type": "string", "pattern": "^C[0-9]{3}$" },
+        "nume": { "type": "string" },
+        "descriere": { "type": "string" },
+        "restrictii": { "type": "string" }
+      }
+    },
+    "furnizor": {
+      "type": "object",
+      "required": ["id", "nume", "tara", "contact", "rating"],
+      "properties": {
+        "id": { "type": "string", "pattern": "^F[0-9]{3}$" },
+        "nume": { "type": "string" },
+        "tara": { "type": "string" },
+        "contact": {
+          "type": "object",
+          "required": ["telefon", "email", "adresa"],
+          "properties": {
+            "telefon": {
+              "type": "string",
+              "pattern": "^07[0-9]{8}$"
+            },
+            "email": {
+              "type": "string",
+              "format": "email"
+            },
+            "adresa": { "type": "string" }
+          }
+        },
+        "rating": {
+          "type": "number",
+          "minimum": 1.0,
+          "maximum": 5.0
+        }
+      }
+    },
+    "medicament": {
+      "type": "object",
+      "required": ["id", "denumire", "producator", "forma_farmaceutica",
+                  "prescriptie_necesara", "pret", "stoc", "categorie_id", "furnizor_id"],
+      "properties": {
+        "id": { "type": "string", "pattern": "^M[0-9]{3}$" },
+        "denumire": { "type": "string" },
+        "producator": { "type": "string" },
+        "forma_farmaceutica": { "type": "string" },
+        "prescriptie_necesara": { "type": "boolean" },
+        "pret": {
+          "type": "object",
+          "required": ["valoare", "moneda"],
+          "properties": {
+            "valoare": { "type": "number", "minimum": 0 },
+            "moneda": { "type": "string", "default": "RON" }
+          }
+        },
+        "stoc": {
+          "type": "object",
+          "required": ["cantitate", "data_expirare", "lot"],
+          "properties": {
+            "cantitate": { "type": "integer", "minimum": 0 },
+            "data_expirare": {
+              "type": "string",
+              "format": "date"
+            },
+            "lot": { "type": "string" }
+          }
+        },
+        "categorie_id": { "type": "string", "pattern": "^C[0-9]{3}$" },
+        "furnizor_id": { "type": "string", "pattern": "^F[0-9]{3}$" }
+      }
+    },
+    "inventar": {
+      "type": "object",
+      "required": ["id", "data", "responsabil", "medicamente_verificate"],
+      "properties": {
+        "id": { "type": "string", "pattern": "^I[0-9]{3}$" },
+        "data": {
+          "type": "string",
+          "format": "date"
+        },
+        "responsabil": { "type": "string" },
+        "medicamente_verificate": {
+          "type": "array",
+          "items": {
+            "type": "object",
+            "required": ["medicament_id", "cantitate_fizica", "cantitate_sistem", "diferenta", "observatii"],
+            "properties": {
+              "medicament_id": { "type": "string", "pattern": "^M[0-9]{3}$" },
+              "cantitate_fizica": { "type": "integer", "minimum": 0 },
+              "cantitate_sistem": { "type": "integer", "minimum": 0 },
+              "diferenta": { "type": "integer" },
+              "observatii": { "type": "string" }
+            }
+          },
+          "minItems": 1
+        }
+      }
+    }
+  }
+}

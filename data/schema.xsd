@@ -1,0 +1,166 @@
+<?xml version="1.0" encoding="UTF-8"?>
+<xs:schema xmlns:xs="http://www.w3.org/2001/XMLSchema">
+
+    <!-- tipului de bază pentru elemente cu ID -->
+    <xs:complexType name="tip_entitate_baza">
+        <xs:attribute name="id" type="xs:ID" use="required"/>
+    </xs:complexType>
+
+    <!-- tipul de categorie -->
+    <xs:complexType name="tip_categorie">
+        <xs:complexContent>
+            <xs:extension base="tip_entitate_baza">
+                <xs:sequence>
+                    <xs:element name="descriere" type="xs:string"/>
+                    <xs:element name="restrictii" type="xs:string"/>
+                </xs:sequence>
+                <xs:attribute name="nume" type="xs:string" use="required"/>
+            </xs:extension>
+        </xs:complexContent>
+    </xs:complexType>
+
+    <!-- tipul pentru informații de contact -->
+    <xs:complexType name="tip_contact">
+        <xs:sequence>
+            <xs:element name="telefon" type="tip_telefon"/>
+            <xs:element name="email" type="tip_email"/>
+            <xs:element name="adresa" type="xs:string"/>
+        </xs:sequence>
+    </xs:complexType>
+
+    <!-- tipul pentru furnizor -->
+    <xs:complexType name="tip_furnizor">
+        <xs:complexContent>
+            <xs:extension base="tip_entitate_baza">
+                <xs:sequence>
+                    <xs:element name="contact" type="tip_contact"/>
+                    <xs:element name="rating" type="tip_rating"/>
+                </xs:sequence>
+                <xs:attribute name="nume" type="xs:string" use="required"/>
+                <xs:attribute name="tara" type="xs:string" use="required"/>
+            </xs:extension>
+        </xs:complexContent>
+    </xs:complexType>
+
+    <!-- tipul pentru stoc -->
+    <xs:complexType name="tip_stoc">
+        <xs:sequence>
+            <xs:element name="cantitate" type="xs:positiveInteger"/>
+            <xs:element name="data_expirare" type="xs:date"/>
+            <xs:element name="lot" type="xs:string"/>
+        </xs:sequence>
+    </xs:complexType>
+
+    <!-- tipul pentru preț -->
+    <xs:complexType name="tip_pret">
+        <xs:simpleContent>
+            <xs:extension base="xs:decimal">
+                <xs:attribute name="moneda" type="xs:string" default="RON"/>
+            </xs:extension>
+        </xs:simpleContent>
+    </xs:complexType>
+
+    <!-- tipul pentru medicament -->
+    <xs:complexType name="tip_medicament">
+        <xs:complexContent>
+            <xs:extension base="tip_entitate_baza">
+                <xs:sequence>
+                    <xs:element name="denumire" type="xs:string"/>
+                    <xs:element name="producator" type="xs:string"/>
+                    <xs:element name="forma_farmaceutica" type="xs:string"/>
+                    <xs:element name="prescriptie_necesara" type="xs:boolean"/>
+                    <xs:element name="pret" type="tip_pret"/>
+                    <xs:element name="stoc" type="tip_stoc"/>
+                    <xs:element name="furnizor_id" type="xs:IDREF"/>
+                </xs:sequence>
+                <xs:attribute name="categorie_id" type="xs:IDREF" use="required"/>
+            </xs:extension>
+        </xs:complexContent>
+    </xs:complexType>
+
+    <!-- tipul pentru medicament verificat -->
+    <xs:complexType name="tip_medicament_verificat">
+        <xs:sequence>
+            <xs:element name="cantitate_fizica" type="xs:nonNegativeInteger"/>
+            <xs:element name="cantitate_sistem" type="xs:nonNegativeInteger"/>
+            <xs:element name="diferenta" type="xs:integer"/>
+            <xs:element name="observatii" type="xs:string"/>
+        </xs:sequence>
+        <xs:attribute name="id" type="xs:IDREF" use="required"/>
+    </xs:complexType>
+
+    <!-- tipul pentru inventar -->
+    <xs:complexType name="tip_inventar">
+        <xs:complexContent>
+            <xs:extension base="tip_entitate_baza">
+                <xs:sequence>
+                    <xs:element name="medicament_verificat" type="tip_medicament_verificat" maxOccurs="unbounded"/>
+                </xs:sequence>
+                <xs:attribute name="data" type="xs:date" use="required"/>
+                <xs:attribute name="responsabil" type="xs:string" use="required"/>
+            </xs:extension>
+        </xs:complexContent>
+    </xs:complexType>
+
+    <!-- restricție pentru formatul telefonului -->
+    <xs:simpleType name="tip_telefon">
+        <xs:restriction base="xs:string">
+            <xs:pattern value="07[0-9]{8}"/>
+        </xs:restriction>
+    </xs:simpleType>
+
+    <!-- restricție pentru formatul email-ului -->
+    <xs:simpleType name="tip_email">
+        <xs:restriction base="xs:string">
+            <xs:pattern value="[^@]+@[^\.]+\..+"/>
+        </xs:restriction>
+    </xs:simpleType>
+
+    <!-- restricție pentru rating -->
+    <xs:simpleType name="tip_rating">
+        <xs:restriction base="xs:decimal">
+            <xs:minInclusive value="1.0"/>
+            <xs:maxInclusive value="5.0"/>
+            <xs:fractionDigits value="1"/>
+        </xs:restriction>
+    </xs:simpleType>
+
+    <!-- elementul rădăcină -->
+    <xs:element name="farmacie">
+        <xs:complexType>
+            <xs:sequence>
+                <xs:element name="categorii">
+                    <xs:complexType>
+                        <xs:sequence>
+                            <xs:element name="categorie" type="tip_categorie" maxOccurs="unbounded"/>
+                        </xs:sequence>
+                    </xs:complexType>
+                </xs:element>
+                <xs:element name="furnizori">
+                    <xs:complexType>
+                        <xs:sequence>
+                            <xs:element name="furnizor" type="tip_furnizor" maxOccurs="unbounded"/>
+                        </xs:sequence>
+                    </xs:complexType>
+                </xs:element>
+                <xs:element name="medicamente">
+                    <xs:complexType>
+                        <xs:sequence>
+                            <xs:element name="medicament" type="tip_medicament" maxOccurs="unbounded"/>
+                        </xs:sequence>
+                    </xs:complexType>
+                </xs:element>
+                <xs:element name="inventare">
+                    <xs:complexType>
+                        <xs:sequence>
+                            <xs:element name="inventar" type="tip_inventar" maxOccurs="unbounded"/>
+                        </xs:sequence>
+                    </xs:complexType>
+                </xs:element>
+            </xs:sequence>
+            <xs:attribute name="nume" type="xs:string" use="required"/>
+            <xs:attribute name="adresa" type="xs:string" use="required"/>
+        </xs:complexType>
+    </xs:element>
+
+</xs:schema>

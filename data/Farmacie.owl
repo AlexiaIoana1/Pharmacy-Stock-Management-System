@@ -1,0 +1,1949 @@
+<?xml version="1.0"?>
+<Ontology xmlns="http://www.w3.org/2002/07/owl#"
+     xml:base="http://www.exemplufarmacie.ro/ontology"
+     xmlns:rdf="http://www.w3.org/1999/02/22-rdf-syntax-ns#"
+     xmlns:xml="http://www.w3.org/XML/1998/namespace"
+     xmlns:xsd="http://www.w3.org/2001/XMLSchema#"
+     xmlns:rdfs="http://www.w3.org/2000/01/rdf-schema#"
+     ontologyIRI="http://www.exemplufarmacie.ro/ontology">
+    <Prefix name="" IRI="http://www.semanticweb.org/alyco/ontologies/2025/4/untitled-ontology-9/"/>
+    <Prefix name="owl" IRI="http://www.w3.org/2002/07/owl#"/>
+    <Prefix name="rdf" IRI="http://www.w3.org/1999/02/22-rdf-syntax-ns#"/>
+    <Prefix name="xml" IRI="http://www.w3.org/XML/1998/namespace"/>
+    <Prefix name="xsd" IRI="http://www.w3.org/2001/XMLSchema#"/>
+    <Prefix name="rdfs" IRI="http://www.w3.org/2000/01/rdf-schema#"/>
+    <Declaration>
+        <Class IRI="#Categorie"/>
+    </Declaration>
+    <Declaration>
+        <Class IRI="#Contact"/>
+    </Declaration>
+    <Declaration>
+        <Class IRI="#Farmacie"/>
+    </Declaration>
+    <Declaration>
+        <Class IRI="#Furnizor"/>
+    </Declaration>
+    <Declaration>
+        <Class IRI="#Inventar"/>
+    </Declaration>
+    <Declaration>
+        <Class IRI="#Medicament"/>
+    </Declaration>
+    <Declaration>
+        <Class IRI="#MedicamentVerificat"/>
+    </Declaration>
+    <Declaration>
+        <Class IRI="#Stoc"/>
+    </Declaration>
+    <Declaration>
+        <ObjectProperty IRI="#apartineCategorie"/>
+    </Declaration>
+    <Declaration>
+        <ObjectProperty IRI="#areCategorie"/>
+    </Declaration>
+    <Declaration>
+        <ObjectProperty IRI="#areContact"/>
+    </Declaration>
+    <Declaration>
+        <ObjectProperty IRI="#areFurnizor"/>
+    </Declaration>
+    <Declaration>
+        <ObjectProperty IRI="#areInventar"/>
+    </Declaration>
+    <Declaration>
+        <ObjectProperty IRI="#areMedicament"/>
+    </Declaration>
+    <Declaration>
+        <ObjectProperty IRI="#areStoc"/>
+    </Declaration>
+    <Declaration>
+        <ObjectProperty IRI="#contine"/>
+    </Declaration>
+    <Declaration>
+        <ObjectProperty IRI="#esteProdusDe"/>
+    </Declaration>
+    <Declaration>
+        <ObjectProperty IRI="#verificaMedicament"/>
+    </Declaration>
+    <Declaration>
+        <DataProperty IRI="#adresa"/>
+    </Declaration>
+    <Declaration>
+        <DataProperty IRI="#cantitate"/>
+    </Declaration>
+    <Declaration>
+        <DataProperty IRI="#cantitate_fizica"/>
+    </Declaration>
+    <Declaration>
+        <DataProperty IRI="#cantitate_sistem"/>
+    </Declaration>
+    <Declaration>
+        <DataProperty IRI="#data"/>
+    </Declaration>
+    <Declaration>
+        <DataProperty IRI="#data_expirare"/>
+    </Declaration>
+    <Declaration>
+        <DataProperty IRI="#denumire"/>
+    </Declaration>
+    <Declaration>
+        <DataProperty IRI="#descriere"/>
+    </Declaration>
+    <Declaration>
+        <DataProperty IRI="#diferenta"/>
+    </Declaration>
+    <Declaration>
+        <DataProperty IRI="#email"/>
+    </Declaration>
+    <Declaration>
+        <DataProperty IRI="#forma_farmaceutica"/>
+    </Declaration>
+    <Declaration>
+        <DataProperty IRI="#id"/>
+    </Declaration>
+    <Declaration>
+        <DataProperty IRI="#lot"/>
+    </Declaration>
+    <Declaration>
+        <DataProperty IRI="#moneda"/>
+    </Declaration>
+    <Declaration>
+        <DataProperty IRI="#nume"/>
+    </Declaration>
+    <Declaration>
+        <DataProperty IRI="#observatii"/>
+    </Declaration>
+    <Declaration>
+        <DataProperty IRI="#prescriptie_necesara"/>
+    </Declaration>
+    <Declaration>
+        <DataProperty IRI="#pret"/>
+    </Declaration>
+    <Declaration>
+        <DataProperty IRI="#producator"/>
+    </Declaration>
+    <Declaration>
+        <DataProperty IRI="#rating"/>
+    </Declaration>
+    <Declaration>
+        <DataProperty IRI="#responsabil"/>
+    </Declaration>
+    <Declaration>
+        <DataProperty IRI="#restrictii"/>
+    </Declaration>
+    <Declaration>
+        <DataProperty IRI="#tara"/>
+    </Declaration>
+    <Declaration>
+        <DataProperty IRI="#telefon"/>
+    </Declaration>
+    <Declaration>
+        <NamedIndividual IRI="#C001"/>
+    </Declaration>
+    <Declaration>
+        <NamedIndividual IRI="#C002"/>
+    </Declaration>
+    <Declaration>
+        <NamedIndividual IRI="#C003"/>
+    </Declaration>
+    <Declaration>
+        <NamedIndividual IRI="#C004"/>
+    </Declaration>
+    <Declaration>
+        <NamedIndividual IRI="#C005"/>
+    </Declaration>
+    <Declaration>
+        <NamedIndividual IRI="#ContactF001"/>
+    </Declaration>
+    <Declaration>
+        <NamedIndividual IRI="#ContactF002"/>
+    </Declaration>
+    <Declaration>
+        <NamedIndividual IRI="#ContactF003"/>
+    </Declaration>
+    <Declaration>
+        <NamedIndividual IRI="#F001"/>
+    </Declaration>
+    <Declaration>
+        <NamedIndividual IRI="#F002"/>
+    </Declaration>
+    <Declaration>
+        <NamedIndividual IRI="#F003"/>
+    </Declaration>
+    <Declaration>
+        <NamedIndividual IRI="#FarmaciaVerde"/>
+    </Declaration>
+    <Declaration>
+        <NamedIndividual IRI="#INV001"/>
+    </Declaration>
+    <Declaration>
+        <NamedIndividual IRI="#INV002"/>
+    </Declaration>
+    <Declaration>
+        <NamedIndividual IRI="#M001"/>
+    </Declaration>
+    <Declaration>
+        <NamedIndividual IRI="#M002"/>
+    </Declaration>
+    <Declaration>
+        <NamedIndividual IRI="#M003"/>
+    </Declaration>
+    <Declaration>
+        <NamedIndividual IRI="#M004"/>
+    </Declaration>
+    <Declaration>
+        <NamedIndividual IRI="#M005"/>
+    </Declaration>
+    <Declaration>
+        <NamedIndividual IRI="#M006"/>
+    </Declaration>
+    <Declaration>
+        <NamedIndividual IRI="#M007"/>
+    </Declaration>
+    <Declaration>
+        <NamedIndividual IRI="#M008"/>
+    </Declaration>
+    <Declaration>
+        <NamedIndividual IRI="#M009"/>
+    </Declaration>
+    <Declaration>
+        <NamedIndividual IRI="#MV001_1"/>
+    </Declaration>
+    <Declaration>
+        <NamedIndividual IRI="#MV001_2"/>
+    </Declaration>
+    <Declaration>
+        <NamedIndividual IRI="#MV001_3"/>
+    </Declaration>
+    <Declaration>
+        <NamedIndividual IRI="#MV002_1"/>
+    </Declaration>
+    <Declaration>
+        <NamedIndividual IRI="#MV002_2"/>
+    </Declaration>
+    <Declaration>
+        <NamedIndividual IRI="#MV002_3"/>
+    </Declaration>
+    <Declaration>
+        <NamedIndividual IRI="#StocM001"/>
+    </Declaration>
+    <Declaration>
+        <NamedIndividual IRI="#StocM002"/>
+    </Declaration>
+    <Declaration>
+        <NamedIndividual IRI="#StocM003"/>
+    </Declaration>
+    <Declaration>
+        <NamedIndividual IRI="#StocM004"/>
+    </Declaration>
+    <Declaration>
+        <NamedIndividual IRI="#StocM005"/>
+    </Declaration>
+    <Declaration>
+        <NamedIndividual IRI="#StocM006"/>
+    </Declaration>
+    <Declaration>
+        <NamedIndividual IRI="#StocM007"/>
+    </Declaration>
+    <Declaration>
+        <NamedIndividual IRI="#StocM008"/>
+    </Declaration>
+    <Declaration>
+        <NamedIndividual IRI="#StocM009"/>
+    </Declaration>
+    <Declaration>
+        <Datatype abbreviatedIRI="xsd:date"/>
+    </Declaration>
+    <SubClassOf>
+        <Class IRI="#MedicamentVerificat"/>
+        <Class IRI="#Stoc"/>
+    </SubClassOf>
+    <ClassAssertion>
+        <Class IRI="#Categorie"/>
+        <NamedIndividual IRI="#C001"/>
+    </ClassAssertion>
+    <ClassAssertion>
+        <Class IRI="#Categorie"/>
+        <NamedIndividual IRI="#C002"/>
+    </ClassAssertion>
+    <ClassAssertion>
+        <Class IRI="#Categorie"/>
+        <NamedIndividual IRI="#C003"/>
+    </ClassAssertion>
+    <ClassAssertion>
+        <Class IRI="#Categorie"/>
+        <NamedIndividual IRI="#C004"/>
+    </ClassAssertion>
+    <ClassAssertion>
+        <Class IRI="#Categorie"/>
+        <NamedIndividual IRI="#C005"/>
+    </ClassAssertion>
+    <ClassAssertion>
+        <Class IRI="#Contact"/>
+        <NamedIndividual IRI="#ContactF001"/>
+    </ClassAssertion>
+    <ClassAssertion>
+        <Class IRI="#Contact"/>
+        <NamedIndividual IRI="#ContactF002"/>
+    </ClassAssertion>
+    <ClassAssertion>
+        <Class IRI="#Contact"/>
+        <NamedIndividual IRI="#ContactF003"/>
+    </ClassAssertion>
+    <ClassAssertion>
+        <Class IRI="#Furnizor"/>
+        <NamedIndividual IRI="#F001"/>
+    </ClassAssertion>
+    <ClassAssertion>
+        <Class IRI="#Furnizor"/>
+        <NamedIndividual IRI="#F002"/>
+    </ClassAssertion>
+    <ClassAssertion>
+        <Class IRI="#Furnizor"/>
+        <NamedIndividual IRI="#F003"/>
+    </ClassAssertion>
+    <ClassAssertion>
+        <Class IRI="#Farmacie"/>
+        <NamedIndividual IRI="#FarmaciaVerde"/>
+    </ClassAssertion>
+    <ClassAssertion>
+        <Class IRI="#Inventar"/>
+        <NamedIndividual IRI="#INV001"/>
+    </ClassAssertion>
+    <ClassAssertion>
+        <Class IRI="#Inventar"/>
+        <NamedIndividual IRI="#INV002"/>
+    </ClassAssertion>
+    <ClassAssertion>
+        <Class IRI="#Medicament"/>
+        <NamedIndividual IRI="#M001"/>
+    </ClassAssertion>
+    <ClassAssertion>
+        <Class IRI="#Medicament"/>
+        <NamedIndividual IRI="#M002"/>
+    </ClassAssertion>
+    <ClassAssertion>
+        <Class IRI="#Medicament"/>
+        <NamedIndividual IRI="#M003"/>
+    </ClassAssertion>
+    <ClassAssertion>
+        <Class IRI="#Medicament"/>
+        <NamedIndividual IRI="#M004"/>
+    </ClassAssertion>
+    <ClassAssertion>
+        <Class IRI="#Medicament"/>
+        <NamedIndividual IRI="#M005"/>
+    </ClassAssertion>
+    <ClassAssertion>
+        <Class IRI="#Medicament"/>
+        <NamedIndividual IRI="#M006"/>
+    </ClassAssertion>
+    <ClassAssertion>
+        <Class IRI="#Medicament"/>
+        <NamedIndividual IRI="#M007"/>
+    </ClassAssertion>
+    <ClassAssertion>
+        <Class IRI="#Medicament"/>
+        <NamedIndividual IRI="#M008"/>
+    </ClassAssertion>
+    <ClassAssertion>
+        <Class IRI="#Medicament"/>
+        <NamedIndividual IRI="#M009"/>
+    </ClassAssertion>
+    <ClassAssertion>
+        <Class IRI="#MedicamentVerificat"/>
+        <NamedIndividual IRI="#MV001_1"/>
+    </ClassAssertion>
+    <ClassAssertion>
+        <Class IRI="#MedicamentVerificat"/>
+        <NamedIndividual IRI="#MV001_2"/>
+    </ClassAssertion>
+    <ClassAssertion>
+        <Class IRI="#MedicamentVerificat"/>
+        <NamedIndividual IRI="#MV001_3"/>
+    </ClassAssertion>
+    <ClassAssertion>
+        <Class IRI="#MedicamentVerificat"/>
+        <NamedIndividual IRI="#MV002_1"/>
+    </ClassAssertion>
+    <ClassAssertion>
+        <Class IRI="#MedicamentVerificat"/>
+        <NamedIndividual IRI="#MV002_2"/>
+    </ClassAssertion>
+    <ClassAssertion>
+        <Class IRI="#MedicamentVerificat"/>
+        <NamedIndividual IRI="#MV002_3"/>
+    </ClassAssertion>
+    <ClassAssertion>
+        <Class IRI="#Stoc"/>
+        <NamedIndividual IRI="#StocM001"/>
+    </ClassAssertion>
+    <ClassAssertion>
+        <Class IRI="#Stoc"/>
+        <NamedIndividual IRI="#StocM002"/>
+    </ClassAssertion>
+    <ClassAssertion>
+        <Class IRI="#Stoc"/>
+        <NamedIndividual IRI="#StocM003"/>
+    </ClassAssertion>
+    <ClassAssertion>
+        <Class IRI="#Stoc"/>
+        <NamedIndividual IRI="#StocM004"/>
+    </ClassAssertion>
+    <ClassAssertion>
+        <Class IRI="#Stoc"/>
+        <NamedIndividual IRI="#StocM005"/>
+    </ClassAssertion>
+    <ClassAssertion>
+        <Class IRI="#Stoc"/>
+        <NamedIndividual IRI="#StocM006"/>
+    </ClassAssertion>
+    <ClassAssertion>
+        <Class IRI="#Stoc"/>
+        <NamedIndividual IRI="#StocM007"/>
+    </ClassAssertion>
+    <ClassAssertion>
+        <Class IRI="#Stoc"/>
+        <NamedIndividual IRI="#StocM008"/>
+    </ClassAssertion>
+    <ClassAssertion>
+        <Class IRI="#Stoc"/>
+        <NamedIndividual IRI="#StocM009"/>
+    </ClassAssertion>
+    <ObjectPropertyAssertion>
+        <ObjectProperty IRI="#areContact"/>
+        <NamedIndividual IRI="#F001"/>
+        <NamedIndividual IRI="#ContactF001"/>
+    </ObjectPropertyAssertion>
+    <ObjectPropertyAssertion>
+        <ObjectProperty IRI="#areContact"/>
+        <NamedIndividual IRI="#F002"/>
+        <NamedIndividual IRI="#ContactF002"/>
+    </ObjectPropertyAssertion>
+    <ObjectPropertyAssertion>
+        <ObjectProperty IRI="#areContact"/>
+        <NamedIndividual IRI="#F003"/>
+        <NamedIndividual IRI="#ContactF003"/>
+    </ObjectPropertyAssertion>
+    <ObjectPropertyAssertion>
+        <ObjectProperty IRI="#areCategorie"/>
+        <NamedIndividual IRI="#FarmaciaVerde"/>
+        <NamedIndividual IRI="#C001"/>
+    </ObjectPropertyAssertion>
+    <ObjectPropertyAssertion>
+        <ObjectProperty IRI="#areCategorie"/>
+        <NamedIndividual IRI="#FarmaciaVerde"/>
+        <NamedIndividual IRI="#C002"/>
+    </ObjectPropertyAssertion>
+    <ObjectPropertyAssertion>
+        <ObjectProperty IRI="#areCategorie"/>
+        <NamedIndividual IRI="#FarmaciaVerde"/>
+        <NamedIndividual IRI="#C003"/>
+    </ObjectPropertyAssertion>
+    <ObjectPropertyAssertion>
+        <ObjectProperty IRI="#areCategorie"/>
+        <NamedIndividual IRI="#FarmaciaVerde"/>
+        <NamedIndividual IRI="#C004"/>
+    </ObjectPropertyAssertion>
+    <ObjectPropertyAssertion>
+        <ObjectProperty IRI="#areCategorie"/>
+        <NamedIndividual IRI="#FarmaciaVerde"/>
+        <NamedIndividual IRI="#C005"/>
+    </ObjectPropertyAssertion>
+    <ObjectPropertyAssertion>
+        <ObjectProperty IRI="#areFurnizor"/>
+        <NamedIndividual IRI="#FarmaciaVerde"/>
+        <NamedIndividual IRI="#F001"/>
+    </ObjectPropertyAssertion>
+    <ObjectPropertyAssertion>
+        <ObjectProperty IRI="#areFurnizor"/>
+        <NamedIndividual IRI="#FarmaciaVerde"/>
+        <NamedIndividual IRI="#F002"/>
+    </ObjectPropertyAssertion>
+    <ObjectPropertyAssertion>
+        <ObjectProperty IRI="#areFurnizor"/>
+        <NamedIndividual IRI="#FarmaciaVerde"/>
+        <NamedIndividual IRI="#F003"/>
+    </ObjectPropertyAssertion>
+    <ObjectPropertyAssertion>
+        <ObjectProperty IRI="#areInventar"/>
+        <NamedIndividual IRI="#FarmaciaVerde"/>
+        <NamedIndividual IRI="#INV001"/>
+    </ObjectPropertyAssertion>
+    <ObjectPropertyAssertion>
+        <ObjectProperty IRI="#areInventar"/>
+        <NamedIndividual IRI="#FarmaciaVerde"/>
+        <NamedIndividual IRI="#INV002"/>
+    </ObjectPropertyAssertion>
+    <ObjectPropertyAssertion>
+        <ObjectProperty IRI="#areMedicament"/>
+        <NamedIndividual IRI="#FarmaciaVerde"/>
+        <NamedIndividual IRI="#M001"/>
+    </ObjectPropertyAssertion>
+    <ObjectPropertyAssertion>
+        <ObjectProperty IRI="#areMedicament"/>
+        <NamedIndividual IRI="#FarmaciaVerde"/>
+        <NamedIndividual IRI="#M002"/>
+    </ObjectPropertyAssertion>
+    <ObjectPropertyAssertion>
+        <ObjectProperty IRI="#areMedicament"/>
+        <NamedIndividual IRI="#FarmaciaVerde"/>
+        <NamedIndividual IRI="#M003"/>
+    </ObjectPropertyAssertion>
+    <ObjectPropertyAssertion>
+        <ObjectProperty IRI="#areMedicament"/>
+        <NamedIndividual IRI="#FarmaciaVerde"/>
+        <NamedIndividual IRI="#M004"/>
+    </ObjectPropertyAssertion>
+    <ObjectPropertyAssertion>
+        <ObjectProperty IRI="#areMedicament"/>
+        <NamedIndividual IRI="#FarmaciaVerde"/>
+        <NamedIndividual IRI="#M005"/>
+    </ObjectPropertyAssertion>
+    <ObjectPropertyAssertion>
+        <ObjectProperty IRI="#areMedicament"/>
+        <NamedIndividual IRI="#FarmaciaVerde"/>
+        <NamedIndividual IRI="#M006"/>
+    </ObjectPropertyAssertion>
+    <ObjectPropertyAssertion>
+        <ObjectProperty IRI="#areMedicament"/>
+        <NamedIndividual IRI="#FarmaciaVerde"/>
+        <NamedIndividual IRI="#M007"/>
+    </ObjectPropertyAssertion>
+    <ObjectPropertyAssertion>
+        <ObjectProperty IRI="#areMedicament"/>
+        <NamedIndividual IRI="#FarmaciaVerde"/>
+        <NamedIndividual IRI="#M008"/>
+    </ObjectPropertyAssertion>
+    <ObjectPropertyAssertion>
+        <ObjectProperty IRI="#areMedicament"/>
+        <NamedIndividual IRI="#FarmaciaVerde"/>
+        <NamedIndividual IRI="#M009"/>
+    </ObjectPropertyAssertion>
+    <ObjectPropertyAssertion>
+        <ObjectProperty IRI="#contine"/>
+        <NamedIndividual IRI="#INV001"/>
+        <NamedIndividual IRI="#MV001_1"/>
+    </ObjectPropertyAssertion>
+    <ObjectPropertyAssertion>
+        <ObjectProperty IRI="#contine"/>
+        <NamedIndividual IRI="#INV001"/>
+        <NamedIndividual IRI="#MV001_2"/>
+    </ObjectPropertyAssertion>
+    <ObjectPropertyAssertion>
+        <ObjectProperty IRI="#contine"/>
+        <NamedIndividual IRI="#INV001"/>
+        <NamedIndividual IRI="#MV001_3"/>
+    </ObjectPropertyAssertion>
+    <ObjectPropertyAssertion>
+        <ObjectProperty IRI="#contine"/>
+        <NamedIndividual IRI="#INV002"/>
+        <NamedIndividual IRI="#MV002_1"/>
+    </ObjectPropertyAssertion>
+    <ObjectPropertyAssertion>
+        <ObjectProperty IRI="#contine"/>
+        <NamedIndividual IRI="#INV002"/>
+        <NamedIndividual IRI="#MV002_2"/>
+    </ObjectPropertyAssertion>
+    <ObjectPropertyAssertion>
+        <ObjectProperty IRI="#contine"/>
+        <NamedIndividual IRI="#INV002"/>
+        <NamedIndividual IRI="#MV002_3"/>
+    </ObjectPropertyAssertion>
+    <ObjectPropertyAssertion>
+        <ObjectProperty IRI="#apartineCategorie"/>
+        <NamedIndividual IRI="#M001"/>
+        <NamedIndividual IRI="#C001"/>
+    </ObjectPropertyAssertion>
+    <ObjectPropertyAssertion>
+        <ObjectProperty IRI="#areStoc"/>
+        <NamedIndividual IRI="#M001"/>
+        <NamedIndividual IRI="#StocM001"/>
+    </ObjectPropertyAssertion>
+    <ObjectPropertyAssertion>
+        <ObjectProperty IRI="#esteProdusDe"/>
+        <NamedIndividual IRI="#M001"/>
+        <NamedIndividual IRI="#F001"/>
+    </ObjectPropertyAssertion>
+    <ObjectPropertyAssertion>
+        <ObjectProperty IRI="#apartineCategorie"/>
+        <NamedIndividual IRI="#M002"/>
+        <NamedIndividual IRI="#C002"/>
+    </ObjectPropertyAssertion>
+    <ObjectPropertyAssertion>
+        <ObjectProperty IRI="#areStoc"/>
+        <NamedIndividual IRI="#M002"/>
+        <NamedIndividual IRI="#StocM002"/>
+    </ObjectPropertyAssertion>
+    <ObjectPropertyAssertion>
+        <ObjectProperty IRI="#esteProdusDe"/>
+        <NamedIndividual IRI="#M002"/>
+        <NamedIndividual IRI="#F001"/>
+    </ObjectPropertyAssertion>
+    <ObjectPropertyAssertion>
+        <ObjectProperty IRI="#apartineCategorie"/>
+        <NamedIndividual IRI="#M003"/>
+        <NamedIndividual IRI="#C003"/>
+    </ObjectPropertyAssertion>
+    <ObjectPropertyAssertion>
+        <ObjectProperty IRI="#areStoc"/>
+        <NamedIndividual IRI="#M003"/>
+        <NamedIndividual IRI="#StocM003"/>
+    </ObjectPropertyAssertion>
+    <ObjectPropertyAssertion>
+        <ObjectProperty IRI="#esteProdusDe"/>
+        <NamedIndividual IRI="#M003"/>
+        <NamedIndividual IRI="#F002"/>
+    </ObjectPropertyAssertion>
+    <ObjectPropertyAssertion>
+        <ObjectProperty IRI="#apartineCategorie"/>
+        <NamedIndividual IRI="#M004"/>
+        <NamedIndividual IRI="#C004"/>
+    </ObjectPropertyAssertion>
+    <ObjectPropertyAssertion>
+        <ObjectProperty IRI="#areStoc"/>
+        <NamedIndividual IRI="#M004"/>
+        <NamedIndividual IRI="#StocM004"/>
+    </ObjectPropertyAssertion>
+    <ObjectPropertyAssertion>
+        <ObjectProperty IRI="#esteProdusDe"/>
+        <NamedIndividual IRI="#M004"/>
+        <NamedIndividual IRI="#F003"/>
+    </ObjectPropertyAssertion>
+    <ObjectPropertyAssertion>
+        <ObjectProperty IRI="#apartineCategorie"/>
+        <NamedIndividual IRI="#M005"/>
+        <NamedIndividual IRI="#C005"/>
+    </ObjectPropertyAssertion>
+    <ObjectPropertyAssertion>
+        <ObjectProperty IRI="#areStoc"/>
+        <NamedIndividual IRI="#M005"/>
+        <NamedIndividual IRI="#StocM005"/>
+    </ObjectPropertyAssertion>
+    <ObjectPropertyAssertion>
+        <ObjectProperty IRI="#esteProdusDe"/>
+        <NamedIndividual IRI="#M005"/>
+        <NamedIndividual IRI="#F002"/>
+    </ObjectPropertyAssertion>
+    <ObjectPropertyAssertion>
+        <ObjectProperty IRI="#apartineCategorie"/>
+        <NamedIndividual IRI="#M006"/>
+        <NamedIndividual IRI="#C001"/>
+    </ObjectPropertyAssertion>
+    <ObjectPropertyAssertion>
+        <ObjectProperty IRI="#areStoc"/>
+        <NamedIndividual IRI="#M006"/>
+        <NamedIndividual IRI="#StocM006"/>
+    </ObjectPropertyAssertion>
+    <ObjectPropertyAssertion>
+        <ObjectProperty IRI="#esteProdusDe"/>
+        <NamedIndividual IRI="#M006"/>
+        <NamedIndividual IRI="#F003"/>
+    </ObjectPropertyAssertion>
+    <ObjectPropertyAssertion>
+        <ObjectProperty IRI="#apartineCategorie"/>
+        <NamedIndividual IRI="#M007"/>
+        <NamedIndividual IRI="#C002"/>
+    </ObjectPropertyAssertion>
+    <ObjectPropertyAssertion>
+        <ObjectProperty IRI="#areStoc"/>
+        <NamedIndividual IRI="#M007"/>
+        <NamedIndividual IRI="#StocM007"/>
+    </ObjectPropertyAssertion>
+    <ObjectPropertyAssertion>
+        <ObjectProperty IRI="#esteProdusDe"/>
+        <NamedIndividual IRI="#M007"/>
+        <NamedIndividual IRI="#F001"/>
+    </ObjectPropertyAssertion>
+    <ObjectPropertyAssertion>
+        <ObjectProperty IRI="#apartineCategorie"/>
+        <NamedIndividual IRI="#M008"/>
+        <NamedIndividual IRI="#C005"/>
+    </ObjectPropertyAssertion>
+    <ObjectPropertyAssertion>
+        <ObjectProperty IRI="#areStoc"/>
+        <NamedIndividual IRI="#M008"/>
+        <NamedIndividual IRI="#StocM008"/>
+    </ObjectPropertyAssertion>
+    <ObjectPropertyAssertion>
+        <ObjectProperty IRI="#esteProdusDe"/>
+        <NamedIndividual IRI="#M008"/>
+        <NamedIndividual IRI="#F002"/>
+    </ObjectPropertyAssertion>
+    <ObjectPropertyAssertion>
+        <ObjectProperty IRI="#apartineCategorie"/>
+        <NamedIndividual IRI="#M009"/>
+        <NamedIndividual IRI="#C004"/>
+    </ObjectPropertyAssertion>
+    <ObjectPropertyAssertion>
+        <ObjectProperty IRI="#areStoc"/>
+        <NamedIndividual IRI="#M009"/>
+        <NamedIndividual IRI="#StocM009"/>
+    </ObjectPropertyAssertion>
+    <ObjectPropertyAssertion>
+        <ObjectProperty IRI="#esteProdusDe"/>
+        <NamedIndividual IRI="#M009"/>
+        <NamedIndividual IRI="#F001"/>
+    </ObjectPropertyAssertion>
+    <ObjectPropertyAssertion>
+        <ObjectProperty IRI="#verificaMedicament"/>
+        <NamedIndividual IRI="#MV001_1"/>
+        <NamedIndividual IRI="#M001"/>
+    </ObjectPropertyAssertion>
+    <ObjectPropertyAssertion>
+        <ObjectProperty IRI="#verificaMedicament"/>
+        <NamedIndividual IRI="#MV001_2"/>
+        <NamedIndividual IRI="#M002"/>
+    </ObjectPropertyAssertion>
+    <ObjectPropertyAssertion>
+        <ObjectProperty IRI="#verificaMedicament"/>
+        <NamedIndividual IRI="#MV001_3"/>
+        <NamedIndividual IRI="#M003"/>
+    </ObjectPropertyAssertion>
+    <ObjectPropertyAssertion>
+        <ObjectProperty IRI="#verificaMedicament"/>
+        <NamedIndividual IRI="#MV002_1"/>
+        <NamedIndividual IRI="#M004"/>
+    </ObjectPropertyAssertion>
+    <ObjectPropertyAssertion>
+        <ObjectProperty IRI="#verificaMedicament"/>
+        <NamedIndividual IRI="#MV002_2"/>
+        <NamedIndividual IRI="#M005"/>
+    </ObjectPropertyAssertion>
+    <ObjectPropertyAssertion>
+        <ObjectProperty IRI="#verificaMedicament"/>
+        <NamedIndividual IRI="#MV002_3"/>
+        <NamedIndividual IRI="#M006"/>
+    </ObjectPropertyAssertion>
+    <DataPropertyAssertion>
+        <DataProperty IRI="#descriere"/>
+        <NamedIndividual IRI="#C001"/>
+        <Literal>Medicamente utilizate pentru tratarea infecțiilor bacteriene</Literal>
+    </DataPropertyAssertion>
+    <DataPropertyAssertion>
+        <DataProperty IRI="#id"/>
+        <NamedIndividual IRI="#C001"/>
+        <Literal>C001</Literal>
+    </DataPropertyAssertion>
+    <DataPropertyAssertion>
+        <DataProperty IRI="#nume"/>
+        <NamedIndividual IRI="#C001"/>
+        <Literal>Antibiotice</Literal>
+    </DataPropertyAssertion>
+    <DataPropertyAssertion>
+        <DataProperty IRI="#restrictii"/>
+        <NamedIndividual IRI="#C001"/>
+        <Literal>Unele necesită prescripție medicală</Literal>
+    </DataPropertyAssertion>
+    <DataPropertyAssertion>
+        <DataProperty IRI="#descriere"/>
+        <NamedIndividual IRI="#C002"/>
+        <Literal>Medicamente pentru calmarea durerii</Literal>
+    </DataPropertyAssertion>
+    <DataPropertyAssertion>
+        <DataProperty IRI="#id"/>
+        <NamedIndividual IRI="#C002"/>
+        <Literal>C002</Literal>
+    </DataPropertyAssertion>
+    <DataPropertyAssertion>
+        <DataProperty IRI="#nume"/>
+        <NamedIndividual IRI="#C002"/>
+        <Literal>Analgezice</Literal>
+    </DataPropertyAssertion>
+    <DataPropertyAssertion>
+        <DataProperty IRI="#restrictii"/>
+        <NamedIndividual IRI="#C002"/>
+        <Literal>Anumite tipuri sunt cu prescripție</Literal>
+    </DataPropertyAssertion>
+    <DataPropertyAssertion>
+        <DataProperty IRI="#descriere"/>
+        <NamedIndividual IRI="#C003"/>
+        <Literal>Medicamente pentru reducerea inflamațiilor</Literal>
+    </DataPropertyAssertion>
+    <DataPropertyAssertion>
+        <DataProperty IRI="#id"/>
+        <NamedIndividual IRI="#C003"/>
+        <Literal>C003</Literal>
+    </DataPropertyAssertion>
+    <DataPropertyAssertion>
+        <DataProperty IRI="#nume"/>
+        <NamedIndividual IRI="#C003"/>
+        <Literal>Antiinflamatoare</Literal>
+    </DataPropertyAssertion>
+    <DataPropertyAssertion>
+        <DataProperty IRI="#restrictii"/>
+        <NamedIndividual IRI="#C003"/>
+        <Literal>Se recomandă consultarea medicului</Literal>
+    </DataPropertyAssertion>
+    <DataPropertyAssertion>
+        <DataProperty IRI="#descriere"/>
+        <NamedIndividual IRI="#C004"/>
+        <Literal>Produse pentru completarea necesarului de vitamine și minerale</Literal>
+    </DataPropertyAssertion>
+    <DataPropertyAssertion>
+        <DataProperty IRI="#id"/>
+        <NamedIndividual IRI="#C004"/>
+        <Literal>C004</Literal>
+    </DataPropertyAssertion>
+    <DataPropertyAssertion>
+        <DataProperty IRI="#nume"/>
+        <NamedIndividual IRI="#C004"/>
+        <Literal>Vitamine și suplimente</Literal>
+    </DataPropertyAssertion>
+    <DataPropertyAssertion>
+        <DataProperty IRI="#restrictii"/>
+        <NamedIndividual IRI="#C004"/>
+        <Literal>Nu necesită prescripție medicală</Literal>
+    </DataPropertyAssertion>
+    <DataPropertyAssertion>
+        <DataProperty IRI="#descriere"/>
+        <NamedIndividual IRI="#C005"/>
+        <Literal>Produse pentru tratarea afecțiunilor pielii</Literal>
+    </DataPropertyAssertion>
+    <DataPropertyAssertion>
+        <DataProperty IRI="#id"/>
+        <NamedIndividual IRI="#C005"/>
+        <Literal>C005</Literal>
+    </DataPropertyAssertion>
+    <DataPropertyAssertion>
+        <DataProperty IRI="#nume"/>
+        <NamedIndividual IRI="#C005"/>
+        <Literal>Dermatologice</Literal>
+    </DataPropertyAssertion>
+    <DataPropertyAssertion>
+        <DataProperty IRI="#restrictii"/>
+        <NamedIndividual IRI="#C005"/>
+        <Literal>Unele sunt cu prescripție medicală</Literal>
+    </DataPropertyAssertion>
+    <DataPropertyAssertion>
+        <DataProperty IRI="#adresa"/>
+        <NamedIndividual IRI="#ContactF001"/>
+        <Literal>Str. Industriei, Nr. 45, București</Literal>
+    </DataPropertyAssertion>
+    <DataPropertyAssertion>
+        <DataProperty IRI="#email"/>
+        <NamedIndividual IRI="#ContactF001"/>
+        <Literal>comenzi@medifarm.ro</Literal>
+    </DataPropertyAssertion>
+    <DataPropertyAssertion>
+        <DataProperty IRI="#telefon"/>
+        <NamedIndividual IRI="#ContactF001"/>
+        <Literal>0721123456</Literal>
+    </DataPropertyAssertion>
+    <DataPropertyAssertion>
+        <DataProperty IRI="#adresa"/>
+        <NamedIndividual IRI="#ContactF002"/>
+        <Literal>Berliner Str. 78, Berlin</Literal>
+    </DataPropertyAssertion>
+    <DataPropertyAssertion>
+        <DataProperty IRI="#email"/>
+        <NamedIndividual IRI="#ContactF002"/>
+        <Literal>contact@pharmaplus.de</Literal>
+    </DataPropertyAssertion>
+    <DataPropertyAssertion>
+        <DataProperty IRI="#telefon"/>
+        <NamedIndividual IRI="#ContactF002"/>
+        <Literal>0722987654</Literal>
+    </DataPropertyAssertion>
+    <DataPropertyAssertion>
+        <DataProperty IRI="#adresa"/>
+        <NamedIndividual IRI="#ContactF003"/>
+        <Literal>Rue de Santé 23, Paris</Literal>
+    </DataPropertyAssertion>
+    <DataPropertyAssertion>
+        <DataProperty IRI="#email"/>
+        <NamedIndividual IRI="#ContactF003"/>
+        <Literal>info@biopharm.fr</Literal>
+    </DataPropertyAssertion>
+    <DataPropertyAssertion>
+        <DataProperty IRI="#telefon"/>
+        <NamedIndividual IRI="#ContactF003"/>
+        <Literal>0723456789</Literal>
+    </DataPropertyAssertion>
+    <DataPropertyAssertion>
+        <DataProperty IRI="#id"/>
+        <NamedIndividual IRI="#F001"/>
+        <Literal>F001</Literal>
+    </DataPropertyAssertion>
+    <DataPropertyAssertion>
+        <DataProperty IRI="#nume"/>
+        <NamedIndividual IRI="#F001"/>
+        <Literal>MediFarm</Literal>
+    </DataPropertyAssertion>
+    <DataPropertyAssertion>
+        <DataProperty IRI="#rating"/>
+        <NamedIndividual IRI="#F001"/>
+        <Literal>4.8</Literal>
+    </DataPropertyAssertion>
+    <DataPropertyAssertion>
+        <DataProperty IRI="#tara"/>
+        <NamedIndividual IRI="#F001"/>
+        <Literal>România</Literal>
+    </DataPropertyAssertion>
+    <DataPropertyAssertion>
+        <DataProperty IRI="#id"/>
+        <NamedIndividual IRI="#F002"/>
+        <Literal>F002</Literal>
+    </DataPropertyAssertion>
+    <DataPropertyAssertion>
+        <DataProperty IRI="#nume"/>
+        <NamedIndividual IRI="#F002"/>
+        <Literal>PharmaPlus</Literal>
+    </DataPropertyAssertion>
+    <DataPropertyAssertion>
+        <DataProperty IRI="#rating"/>
+        <NamedIndividual IRI="#F002"/>
+        <Literal>4.6</Literal>
+    </DataPropertyAssertion>
+    <DataPropertyAssertion>
+        <DataProperty IRI="#tara"/>
+        <NamedIndividual IRI="#F002"/>
+        <Literal>Germania</Literal>
+    </DataPropertyAssertion>
+    <DataPropertyAssertion>
+        <DataProperty IRI="#id"/>
+        <NamedIndividual IRI="#F003"/>
+        <Literal>F003</Literal>
+    </DataPropertyAssertion>
+    <DataPropertyAssertion>
+        <DataProperty IRI="#nume"/>
+        <NamedIndividual IRI="#F003"/>
+        <Literal>BioPharm</Literal>
+    </DataPropertyAssertion>
+    <DataPropertyAssertion>
+        <DataProperty IRI="#rating"/>
+        <NamedIndividual IRI="#F003"/>
+        <Literal>4.9</Literal>
+    </DataPropertyAssertion>
+    <DataPropertyAssertion>
+        <DataProperty IRI="#tara"/>
+        <NamedIndividual IRI="#F003"/>
+        <Literal>Franța</Literal>
+    </DataPropertyAssertion>
+    <DataPropertyAssertion>
+        <DataProperty IRI="#adresa"/>
+        <NamedIndividual IRI="#FarmaciaVerde"/>
+        <Literal>Str. Sănătății, Nr. 15, București</Literal>
+    </DataPropertyAssertion>
+    <DataPropertyAssertion>
+        <DataProperty IRI="#nume"/>
+        <NamedIndividual IRI="#FarmaciaVerde"/>
+        <Literal>Farmacia Verde</Literal>
+    </DataPropertyAssertion>
+    <DataPropertyAssertion>
+        <DataProperty IRI="#data"/>
+        <NamedIndividual IRI="#INV001"/>
+        <Literal>2025-04-15</Literal>
+    </DataPropertyAssertion>
+    <DataPropertyAssertion>
+        <DataProperty IRI="#id"/>
+        <NamedIndividual IRI="#INV001"/>
+        <Literal>INV001</Literal>
+    </DataPropertyAssertion>
+    <DataPropertyAssertion>
+        <DataProperty IRI="#responsabil"/>
+        <NamedIndividual IRI="#INV001"/>
+        <Literal>Maria Popescu</Literal>
+    </DataPropertyAssertion>
+    <DataPropertyAssertion>
+        <DataProperty IRI="#data"/>
+        <NamedIndividual IRI="#INV002"/>
+        <Literal>2025-05-01</Literal>
+    </DataPropertyAssertion>
+    <DataPropertyAssertion>
+        <DataProperty IRI="#id"/>
+        <NamedIndividual IRI="#INV002"/>
+        <Literal>INV002</Literal>
+    </DataPropertyAssertion>
+    <DataPropertyAssertion>
+        <DataProperty IRI="#responsabil"/>
+        <NamedIndividual IRI="#INV002"/>
+        <Literal>Ion Dumitrescu</Literal>
+    </DataPropertyAssertion>
+    <DataPropertyAssertion>
+        <DataProperty IRI="#denumire"/>
+        <NamedIndividual IRI="#M001"/>
+        <Literal>Amoxicilină</Literal>
+    </DataPropertyAssertion>
+    <DataPropertyAssertion>
+        <DataProperty IRI="#forma_farmaceutica"/>
+        <NamedIndividual IRI="#M001"/>
+        <Literal>capsule</Literal>
+    </DataPropertyAssertion>
+    <DataPropertyAssertion>
+        <DataProperty IRI="#id"/>
+        <NamedIndividual IRI="#M001"/>
+        <Literal>M001</Literal>
+    </DataPropertyAssertion>
+    <DataPropertyAssertion>
+        <DataProperty IRI="#moneda"/>
+        <NamedIndividual IRI="#M001"/>
+        <Literal>RON</Literal>
+    </DataPropertyAssertion>
+    <DataPropertyAssertion>
+        <DataProperty IRI="#prescriptie_necesara"/>
+        <NamedIndividual IRI="#M001"/>
+        <Literal datatypeIRI="http://www.w3.org/2001/XMLSchema#boolean">true</Literal>
+    </DataPropertyAssertion>
+    <DataPropertyAssertion>
+        <DataProperty IRI="#pret"/>
+        <NamedIndividual IRI="#M001"/>
+        <Literal>25.50</Literal>
+    </DataPropertyAssertion>
+    <DataPropertyAssertion>
+        <DataProperty IRI="#producator"/>
+        <NamedIndividual IRI="#M001"/>
+        <Literal>Antibiotice SA</Literal>
+    </DataPropertyAssertion>
+    <DataPropertyAssertion>
+        <DataProperty IRI="#denumire"/>
+        <NamedIndividual IRI="#M002"/>
+        <Literal>Paracetamol</Literal>
+    </DataPropertyAssertion>
+    <DataPropertyAssertion>
+        <DataProperty IRI="#forma_farmaceutica"/>
+        <NamedIndividual IRI="#M002"/>
+        <Literal>comprimate</Literal>
+    </DataPropertyAssertion>
+    <DataPropertyAssertion>
+        <DataProperty IRI="#id"/>
+        <NamedIndividual IRI="#M002"/>
+        <Literal>M002</Literal>
+    </DataPropertyAssertion>
+    <DataPropertyAssertion>
+        <DataProperty IRI="#moneda"/>
+        <NamedIndividual IRI="#M002"/>
+        <Literal>RON</Literal>
+    </DataPropertyAssertion>
+    <DataPropertyAssertion>
+        <DataProperty IRI="#prescriptie_necesara"/>
+        <NamedIndividual IRI="#M002"/>
+        <Literal datatypeIRI="http://www.w3.org/2001/XMLSchema#boolean">false</Literal>
+    </DataPropertyAssertion>
+    <DataPropertyAssertion>
+        <DataProperty IRI="#pret"/>
+        <NamedIndividual IRI="#M002"/>
+        <Literal>15.75</Literal>
+    </DataPropertyAssertion>
+    <DataPropertyAssertion>
+        <DataProperty IRI="#producator"/>
+        <NamedIndividual IRI="#M002"/>
+        <Literal>Zentiva</Literal>
+    </DataPropertyAssertion>
+    <DataPropertyAssertion>
+        <DataProperty IRI="#denumire"/>
+        <NamedIndividual IRI="#M003"/>
+        <Literal>Diclofenac</Literal>
+    </DataPropertyAssertion>
+    <DataPropertyAssertion>
+        <DataProperty IRI="#forma_farmaceutica"/>
+        <NamedIndividual IRI="#M003"/>
+        <Literal>gel</Literal>
+    </DataPropertyAssertion>
+    <DataPropertyAssertion>
+        <DataProperty IRI="#id"/>
+        <NamedIndividual IRI="#M003"/>
+        <Literal>M003</Literal>
+    </DataPropertyAssertion>
+    <DataPropertyAssertion>
+        <DataProperty IRI="#moneda"/>
+        <NamedIndividual IRI="#M003"/>
+        <Literal>RON</Literal>
+    </DataPropertyAssertion>
+    <DataPropertyAssertion>
+        <DataProperty IRI="#prescriptie_necesara"/>
+        <NamedIndividual IRI="#M003"/>
+        <Literal datatypeIRI="http://www.w3.org/2001/XMLSchema#boolean">false</Literal>
+    </DataPropertyAssertion>
+    <DataPropertyAssertion>
+        <DataProperty IRI="#pret"/>
+        <NamedIndividual IRI="#M003"/>
+        <Literal>18.90</Literal>
+    </DataPropertyAssertion>
+    <DataPropertyAssertion>
+        <DataProperty IRI="#producator"/>
+        <NamedIndividual IRI="#M003"/>
+        <Literal>Terapia</Literal>
+    </DataPropertyAssertion>
+    <DataPropertyAssertion>
+        <DataProperty IRI="#denumire"/>
+        <NamedIndividual IRI="#M004"/>
+        <Literal>Vitamina C</Literal>
+    </DataPropertyAssertion>
+    <DataPropertyAssertion>
+        <DataProperty IRI="#forma_farmaceutica"/>
+        <NamedIndividual IRI="#M004"/>
+        <Literal>comprimate efervescente</Literal>
+    </DataPropertyAssertion>
+    <DataPropertyAssertion>
+        <DataProperty IRI="#id"/>
+        <NamedIndividual IRI="#M004"/>
+        <Literal>M004</Literal>
+    </DataPropertyAssertion>
+    <DataPropertyAssertion>
+        <DataProperty IRI="#moneda"/>
+        <NamedIndividual IRI="#M004"/>
+        <Literal>RON</Literal>
+    </DataPropertyAssertion>
+    <DataPropertyAssertion>
+        <DataProperty IRI="#prescriptie_necesara"/>
+        <NamedIndividual IRI="#M004"/>
+        <Literal datatypeIRI="http://www.w3.org/2001/XMLSchema#boolean">false</Literal>
+    </DataPropertyAssertion>
+    <DataPropertyAssertion>
+        <DataProperty IRI="#pret"/>
+        <NamedIndividual IRI="#M004"/>
+        <Literal>22.30</Literal>
+    </DataPropertyAssertion>
+    <DataPropertyAssertion>
+        <DataProperty IRI="#producator"/>
+        <NamedIndividual IRI="#M004"/>
+        <Literal>Bayer</Literal>
+    </DataPropertyAssertion>
+    <DataPropertyAssertion>
+        <DataProperty IRI="#denumire"/>
+        <NamedIndividual IRI="#M005"/>
+        <Literal>Dexametazonă</Literal>
+    </DataPropertyAssertion>
+    <DataPropertyAssertion>
+        <DataProperty IRI="#forma_farmaceutica"/>
+        <NamedIndividual IRI="#M005"/>
+        <Literal>cremă</Literal>
+    </DataPropertyAssertion>
+    <DataPropertyAssertion>
+        <DataProperty IRI="#id"/>
+        <NamedIndividual IRI="#M005"/>
+        <Literal>M005</Literal>
+    </DataPropertyAssertion>
+    <DataPropertyAssertion>
+        <DataProperty IRI="#moneda"/>
+        <NamedIndividual IRI="#M005"/>
+        <Literal>RON</Literal>
+    </DataPropertyAssertion>
+    <DataPropertyAssertion>
+        <DataProperty IRI="#prescriptie_necesara"/>
+        <NamedIndividual IRI="#M005"/>
+        <Literal datatypeIRI="http://www.w3.org/2001/XMLSchema#boolean">true</Literal>
+    </DataPropertyAssertion>
+    <DataPropertyAssertion>
+        <DataProperty IRI="#pret"/>
+        <NamedIndividual IRI="#M005"/>
+        <Literal>35.80</Literal>
+    </DataPropertyAssertion>
+    <DataPropertyAssertion>
+        <DataProperty IRI="#producator"/>
+        <NamedIndividual IRI="#M005"/>
+        <Literal>GSK</Literal>
+    </DataPropertyAssertion>
+    <DataPropertyAssertion>
+        <DataProperty IRI="#denumire"/>
+        <NamedIndividual IRI="#M006"/>
+        <Literal>Azitromicină</Literal>
+    </DataPropertyAssertion>
+    <DataPropertyAssertion>
+        <DataProperty IRI="#forma_farmaceutica"/>
+        <NamedIndividual IRI="#M006"/>
+        <Literal>comprimate</Literal>
+    </DataPropertyAssertion>
+    <DataPropertyAssertion>
+        <DataProperty IRI="#id"/>
+        <NamedIndividual IRI="#M006"/>
+        <Literal>M006</Literal>
+    </DataPropertyAssertion>
+    <DataPropertyAssertion>
+        <DataProperty IRI="#moneda"/>
+        <NamedIndividual IRI="#M006"/>
+        <Literal>RON</Literal>
+    </DataPropertyAssertion>
+    <DataPropertyAssertion>
+        <DataProperty IRI="#prescriptie_necesara"/>
+        <NamedIndividual IRI="#M006"/>
+        <Literal datatypeIRI="http://www.w3.org/2001/XMLSchema#boolean">true</Literal>
+    </DataPropertyAssertion>
+    <DataPropertyAssertion>
+        <DataProperty IRI="#pret"/>
+        <NamedIndividual IRI="#M006"/>
+        <Literal>28.90</Literal>
+    </DataPropertyAssertion>
+    <DataPropertyAssertion>
+        <DataProperty IRI="#producator"/>
+        <NamedIndividual IRI="#M006"/>
+        <Literal>Sandoz</Literal>
+    </DataPropertyAssertion>
+    <DataPropertyAssertion>
+        <DataProperty IRI="#denumire"/>
+        <NamedIndividual IRI="#M007"/>
+        <Literal>Ibuprofen</Literal>
+    </DataPropertyAssertion>
+    <DataPropertyAssertion>
+        <DataProperty IRI="#forma_farmaceutica"/>
+        <NamedIndividual IRI="#M007"/>
+        <Literal>comprimate</Literal>
+    </DataPropertyAssertion>
+    <DataPropertyAssertion>
+        <DataProperty IRI="#id"/>
+        <NamedIndividual IRI="#M007"/>
+        <Literal>M007</Literal>
+    </DataPropertyAssertion>
+    <DataPropertyAssertion>
+        <DataProperty IRI="#moneda"/>
+        <NamedIndividual IRI="#M007"/>
+        <Literal>RON</Literal>
+    </DataPropertyAssertion>
+    <DataPropertyAssertion>
+        <DataProperty IRI="#prescriptie_necesara"/>
+        <NamedIndividual IRI="#M007"/>
+        <Literal datatypeIRI="http://www.w3.org/2001/XMLSchema#boolean">false</Literal>
+    </DataPropertyAssertion>
+    <DataPropertyAssertion>
+        <DataProperty IRI="#pret"/>
+        <NamedIndividual IRI="#M007"/>
+        <Literal>19.75</Literal>
+    </DataPropertyAssertion>
+    <DataPropertyAssertion>
+        <DataProperty IRI="#producator"/>
+        <NamedIndividual IRI="#M007"/>
+        <Literal>Pfizer</Literal>
+    </DataPropertyAssertion>
+    <DataPropertyAssertion>
+        <DataProperty IRI="#denumire"/>
+        <NamedIndividual IRI="#M008"/>
+        <Literal>Hidrocortizon</Literal>
+    </DataPropertyAssertion>
+    <DataPropertyAssertion>
+        <DataProperty IRI="#forma_farmaceutica"/>
+        <NamedIndividual IRI="#M008"/>
+        <Literal>unguent</Literal>
+    </DataPropertyAssertion>
+    <DataPropertyAssertion>
+        <DataProperty IRI="#id"/>
+        <NamedIndividual IRI="#M008"/>
+        <Literal>M008</Literal>
+    </DataPropertyAssertion>
+    <DataPropertyAssertion>
+        <DataProperty IRI="#moneda"/>
+        <NamedIndividual IRI="#M008"/>
+        <Literal>RON</Literal>
+    </DataPropertyAssertion>
+    <DataPropertyAssertion>
+        <DataProperty IRI="#prescriptie_necesara"/>
+        <NamedIndividual IRI="#M008"/>
+        <Literal datatypeIRI="http://www.w3.org/2001/XMLSchema#boolean">false</Literal>
+    </DataPropertyAssertion>
+    <DataPropertyAssertion>
+        <DataProperty IRI="#pret"/>
+        <NamedIndividual IRI="#M008"/>
+        <Literal>19.50</Literal>
+    </DataPropertyAssertion>
+    <DataPropertyAssertion>
+        <DataProperty IRI="#producator"/>
+        <NamedIndividual IRI="#M008"/>
+        <Literal>Johnson and Johnson</Literal>
+    </DataPropertyAssertion>
+    <DataPropertyAssertion>
+        <DataProperty IRI="#denumire"/>
+        <NamedIndividual IRI="#M009"/>
+        <Literal>Magneziu + B6</Literal>
+    </DataPropertyAssertion>
+    <DataPropertyAssertion>
+        <DataProperty IRI="#forma_farmaceutica"/>
+        <NamedIndividual IRI="#M009"/>
+        <Literal>comprimate</Literal>
+    </DataPropertyAssertion>
+    <DataPropertyAssertion>
+        <DataProperty IRI="#id"/>
+        <NamedIndividual IRI="#M009"/>
+        <Literal>M009</Literal>
+    </DataPropertyAssertion>
+    <DataPropertyAssertion>
+        <DataProperty IRI="#moneda"/>
+        <NamedIndividual IRI="#M009"/>
+        <Literal>RON</Literal>
+    </DataPropertyAssertion>
+    <DataPropertyAssertion>
+        <DataProperty IRI="#prescriptie_necesara"/>
+        <NamedIndividual IRI="#M009"/>
+        <Literal datatypeIRI="http://www.w3.org/2001/XMLSchema#boolean">false</Literal>
+    </DataPropertyAssertion>
+    <DataPropertyAssertion>
+        <DataProperty IRI="#pret"/>
+        <NamedIndividual IRI="#M009"/>
+        <Literal>24.60</Literal>
+    </DataPropertyAssertion>
+    <DataPropertyAssertion>
+        <DataProperty IRI="#producator"/>
+        <NamedIndividual IRI="#M009"/>
+        <Literal>Spektrum</Literal>
+    </DataPropertyAssertion>
+    <DataPropertyAssertion>
+        <DataProperty IRI="#cantitate_fizica"/>
+        <NamedIndividual IRI="#MV001_1"/>
+        <Literal>148</Literal>
+    </DataPropertyAssertion>
+    <DataPropertyAssertion>
+        <DataProperty IRI="#cantitate_sistem"/>
+        <NamedIndividual IRI="#MV001_1"/>
+        <Literal>150</Literal>
+    </DataPropertyAssertion>
+    <DataPropertyAssertion>
+        <DataProperty IRI="#diferenta"/>
+        <NamedIndividual IRI="#MV001_1"/>
+        <Literal>-2</Literal>
+    </DataPropertyAssertion>
+    <DataPropertyAssertion>
+        <DataProperty IRI="#id"/>
+        <NamedIndividual IRI="#MV001_1"/>
+        <Literal>M001</Literal>
+    </DataPropertyAssertion>
+    <DataPropertyAssertion>
+        <DataProperty IRI="#observatii"/>
+        <NamedIndividual IRI="#MV001_1"/>
+        <Literal>Posibile erori la eliberare</Literal>
+    </DataPropertyAssertion>
+    <DataPropertyAssertion>
+        <DataProperty IRI="#cantitate_fizica"/>
+        <NamedIndividual IRI="#MV001_2"/>
+        <Literal>250</Literal>
+    </DataPropertyAssertion>
+    <DataPropertyAssertion>
+        <DataProperty IRI="#cantitate_sistem"/>
+        <NamedIndividual IRI="#MV001_2"/>
+        <Literal>250</Literal>
+    </DataPropertyAssertion>
+    <DataPropertyAssertion>
+        <DataProperty IRI="#diferenta"/>
+        <NamedIndividual IRI="#MV001_2"/>
+        <Literal>0</Literal>
+    </DataPropertyAssertion>
+    <DataPropertyAssertion>
+        <DataProperty IRI="#id"/>
+        <NamedIndividual IRI="#MV001_2"/>
+        <Literal>M002</Literal>
+    </DataPropertyAssertion>
+    <DataPropertyAssertion>
+        <DataProperty IRI="#observatii"/>
+        <NamedIndividual IRI="#MV001_2"/>
+        <Literal>Stoc corect</Literal>
+    </DataPropertyAssertion>
+    <DataPropertyAssertion>
+        <DataProperty IRI="#cantitate_fizica"/>
+        <NamedIndividual IRI="#MV001_3"/>
+        <Literal>74</Literal>
+    </DataPropertyAssertion>
+    <DataPropertyAssertion>
+        <DataProperty IRI="#cantitate_sistem"/>
+        <NamedIndividual IRI="#MV001_3"/>
+        <Literal>75</Literal>
+    </DataPropertyAssertion>
+    <DataPropertyAssertion>
+        <DataProperty IRI="#diferenta"/>
+        <NamedIndividual IRI="#MV001_3"/>
+        <Literal>-1</Literal>
+    </DataPropertyAssertion>
+    <DataPropertyAssertion>
+        <DataProperty IRI="#id"/>
+        <NamedIndividual IRI="#MV001_3"/>
+        <Literal>M003</Literal>
+    </DataPropertyAssertion>
+    <DataPropertyAssertion>
+        <DataProperty IRI="#observatii"/>
+        <NamedIndividual IRI="#MV001_3"/>
+        <Literal>Diferență minoră</Literal>
+    </DataPropertyAssertion>
+    <DataPropertyAssertion>
+        <DataProperty IRI="#cantitate_fizica"/>
+        <NamedIndividual IRI="#MV002_1"/>
+        <Literal>180</Literal>
+    </DataPropertyAssertion>
+    <DataPropertyAssertion>
+        <DataProperty IRI="#cantitate_sistem"/>
+        <NamedIndividual IRI="#MV002_1"/>
+        <Literal>180</Literal>
+    </DataPropertyAssertion>
+    <DataPropertyAssertion>
+        <DataProperty IRI="#diferenta"/>
+        <NamedIndividual IRI="#MV002_1"/>
+        <Literal>0</Literal>
+    </DataPropertyAssertion>
+    <DataPropertyAssertion>
+        <DataProperty IRI="#id"/>
+        <NamedIndividual IRI="#MV002_1"/>
+        <Literal>M004</Literal>
+    </DataPropertyAssertion>
+    <DataPropertyAssertion>
+        <DataProperty IRI="#observatii"/>
+        <NamedIndividual IRI="#MV002_1"/>
+        <Literal>Stoc corect</Literal>
+    </DataPropertyAssertion>
+    <DataPropertyAssertion>
+        <DataProperty IRI="#cantitate_fizica"/>
+        <NamedIndividual IRI="#MV002_2"/>
+        <Literal>58</Literal>
+    </DataPropertyAssertion>
+    <DataPropertyAssertion>
+        <DataProperty IRI="#cantitate_sistem"/>
+        <NamedIndividual IRI="#MV002_2"/>
+        <Literal>60</Literal>
+    </DataPropertyAssertion>
+    <DataPropertyAssertion>
+        <DataProperty IRI="#diferenta"/>
+        <NamedIndividual IRI="#MV002_2"/>
+        <Literal>-2</Literal>
+    </DataPropertyAssertion>
+    <DataPropertyAssertion>
+        <DataProperty IRI="#id"/>
+        <NamedIndividual IRI="#MV002_2"/>
+        <Literal>M005</Literal>
+    </DataPropertyAssertion>
+    <DataPropertyAssertion>
+        <DataProperty IRI="#observatii"/>
+        <NamedIndividual IRI="#MV002_2"/>
+        <Literal>Două unități lipsesc</Literal>
+    </DataPropertyAssertion>
+    <DataPropertyAssertion>
+        <DataProperty IRI="#cantitate_fizica"/>
+        <NamedIndividual IRI="#MV002_3"/>
+        <Literal>90</Literal>
+    </DataPropertyAssertion>
+    <DataPropertyAssertion>
+        <DataProperty IRI="#cantitate_sistem"/>
+        <NamedIndividual IRI="#MV002_3"/>
+        <Literal>90</Literal>
+    </DataPropertyAssertion>
+    <DataPropertyAssertion>
+        <DataProperty IRI="#diferenta"/>
+        <NamedIndividual IRI="#MV002_3"/>
+        <Literal>0</Literal>
+    </DataPropertyAssertion>
+    <DataPropertyAssertion>
+        <DataProperty IRI="#id"/>
+        <NamedIndividual IRI="#MV002_3"/>
+        <Literal>M006</Literal>
+    </DataPropertyAssertion>
+    <DataPropertyAssertion>
+        <DataProperty IRI="#observatii"/>
+        <NamedIndividual IRI="#MV002_3"/>
+        <Literal>Stoc corect</Literal>
+    </DataPropertyAssertion>
+    <DataPropertyAssertion>
+        <DataProperty IRI="#cantitate"/>
+        <NamedIndividual IRI="#StocM001"/>
+        <Literal>150</Literal>
+    </DataPropertyAssertion>
+    <DataPropertyAssertion>
+        <DataProperty IRI="#data_expirare"/>
+        <NamedIndividual IRI="#StocM001"/>
+        <Literal>2026-03-15</Literal>
+    </DataPropertyAssertion>
+    <DataPropertyAssertion>
+        <DataProperty IRI="#lot"/>
+        <NamedIndividual IRI="#StocM001"/>
+        <Literal>AMX45678</Literal>
+    </DataPropertyAssertion>
+    <DataPropertyAssertion>
+        <DataProperty IRI="#cantitate"/>
+        <NamedIndividual IRI="#StocM002"/>
+        <Literal>250</Literal>
+    </DataPropertyAssertion>
+    <DataPropertyAssertion>
+        <DataProperty IRI="#data_expirare"/>
+        <NamedIndividual IRI="#StocM002"/>
+        <Literal>2026-06-20</Literal>
+    </DataPropertyAssertion>
+    <DataPropertyAssertion>
+        <DataProperty IRI="#lot"/>
+        <NamedIndividual IRI="#StocM002"/>
+        <Literal>PCM78932</Literal>
+    </DataPropertyAssertion>
+    <DataPropertyAssertion>
+        <DataProperty IRI="#cantitate"/>
+        <NamedIndividual IRI="#StocM003"/>
+        <Literal>75</Literal>
+    </DataPropertyAssertion>
+    <DataPropertyAssertion>
+        <DataProperty IRI="#data_expirare"/>
+        <NamedIndividual IRI="#StocM003"/>
+        <Literal>2025-11-10</Literal>
+    </DataPropertyAssertion>
+    <DataPropertyAssertion>
+        <DataProperty IRI="#lot"/>
+        <NamedIndividual IRI="#StocM003"/>
+        <Literal>DCF12345</Literal>
+    </DataPropertyAssertion>
+    <DataPropertyAssertion>
+        <DataProperty IRI="#cantitate"/>
+        <NamedIndividual IRI="#StocM004"/>
+        <Literal>180</Literal>
+    </DataPropertyAssertion>
+    <DataPropertyAssertion>
+        <DataProperty IRI="#data_expirare"/>
+        <NamedIndividual IRI="#StocM004"/>
+        <Literal>2026-08-05</Literal>
+    </DataPropertyAssertion>
+    <DataPropertyAssertion>
+        <DataProperty IRI="#lot"/>
+        <NamedIndividual IRI="#StocM004"/>
+        <Literal>VTC98765</Literal>
+    </DataPropertyAssertion>
+    <DataPropertyAssertion>
+        <DataProperty IRI="#cantitate"/>
+        <NamedIndividual IRI="#StocM005"/>
+        <Literal>60</Literal>
+    </DataPropertyAssertion>
+    <DataPropertyAssertion>
+        <DataProperty IRI="#data_expirare"/>
+        <NamedIndividual IRI="#StocM005"/>
+        <Literal>2025-09-30</Literal>
+    </DataPropertyAssertion>
+    <DataPropertyAssertion>
+        <DataProperty IRI="#lot"/>
+        <NamedIndividual IRI="#StocM005"/>
+        <Literal>DXM56789</Literal>
+    </DataPropertyAssertion>
+    <DataPropertyAssertion>
+        <DataProperty IRI="#cantitate"/>
+        <NamedIndividual IRI="#StocM006"/>
+        <Literal>90</Literal>
+    </DataPropertyAssertion>
+    <DataPropertyAssertion>
+        <DataProperty IRI="#data_expirare"/>
+        <NamedIndividual IRI="#StocM006"/>
+        <Literal>2026-02-15</Literal>
+    </DataPropertyAssertion>
+    <DataPropertyAssertion>
+        <DataProperty IRI="#lot"/>
+        <NamedIndividual IRI="#StocM006"/>
+        <Literal>AZT34567</Literal>
+    </DataPropertyAssertion>
+    <DataPropertyAssertion>
+        <DataProperty IRI="#cantitate"/>
+        <NamedIndividual IRI="#StocM007"/>
+        <Literal>200</Literal>
+    </DataPropertyAssertion>
+    <DataPropertyAssertion>
+        <DataProperty IRI="#data_expirare"/>
+        <NamedIndividual IRI="#StocM007"/>
+        <Literal>2026-05-10</Literal>
+    </DataPropertyAssertion>
+    <DataPropertyAssertion>
+        <DataProperty IRI="#lot"/>
+        <NamedIndividual IRI="#StocM007"/>
+        <Literal>IBP23456</Literal>
+    </DataPropertyAssertion>
+    <DataPropertyAssertion>
+        <DataProperty IRI="#cantitate"/>
+        <NamedIndividual IRI="#StocM008"/>
+        <Literal>85</Literal>
+    </DataPropertyAssertion>
+    <DataPropertyAssertion>
+        <DataProperty IRI="#data_expirare"/>
+        <NamedIndividual IRI="#StocM008"/>
+        <Literal>2025-12-20</Literal>
+    </DataPropertyAssertion>
+    <DataPropertyAssertion>
+        <DataProperty IRI="#lot"/>
+        <NamedIndividual IRI="#StocM008"/>
+        <Literal>HCT67890</Literal>
+    </DataPropertyAssertion>
+    <DataPropertyAssertion>
+        <DataProperty IRI="#cantitate"/>
+        <NamedIndividual IRI="#StocM009"/>
+        <Literal>120</Literal>
+    </DataPropertyAssertion>
+    <DataPropertyAssertion>
+        <DataProperty IRI="#data_expirare"/>
+        <NamedIndividual IRI="#StocM009"/>
+        <Literal>2026-09-15</Literal>
+    </DataPropertyAssertion>
+    <DataPropertyAssertion>
+        <DataProperty IRI="#lot"/>
+        <NamedIndividual IRI="#StocM009"/>
+        <Literal>MGB12345</Literal>
+    </DataPropertyAssertion>
+    <ObjectPropertyDomain>
+        <ObjectProperty IRI="#apartineCategorie"/>
+        <Class IRI="#Medicament"/>
+    </ObjectPropertyDomain>
+    <ObjectPropertyDomain>
+        <ObjectProperty IRI="#areCategorie"/>
+        <Class IRI="#Farmacie"/>
+    </ObjectPropertyDomain>
+    <ObjectPropertyDomain>
+        <ObjectProperty IRI="#areContact"/>
+        <Class IRI="#Furnizor"/>
+    </ObjectPropertyDomain>
+    <ObjectPropertyDomain>
+        <ObjectProperty IRI="#areFurnizor"/>
+        <Class IRI="#Farmacie"/>
+    </ObjectPropertyDomain>
+    <ObjectPropertyDomain>
+        <ObjectProperty IRI="#areInventar"/>
+        <Class IRI="#Farmacie"/>
+    </ObjectPropertyDomain>
+    <ObjectPropertyDomain>
+        <ObjectProperty IRI="#areMedicament"/>
+        <Class IRI="#Farmacie"/>
+    </ObjectPropertyDomain>
+    <ObjectPropertyDomain>
+        <ObjectProperty IRI="#areStoc"/>
+        <Class IRI="#Medicament"/>
+    </ObjectPropertyDomain>
+    <ObjectPropertyDomain>
+        <ObjectProperty IRI="#contine"/>
+        <Class IRI="#Inventar"/>
+    </ObjectPropertyDomain>
+    <ObjectPropertyDomain>
+        <ObjectProperty IRI="#esteProdusDe"/>
+        <Class IRI="#Medicament"/>
+    </ObjectPropertyDomain>
+    <ObjectPropertyDomain>
+        <ObjectProperty IRI="#verificaMedicament"/>
+        <Class IRI="#MedicamentVerificat"/>
+    </ObjectPropertyDomain>
+    <ObjectPropertyRange>
+        <ObjectProperty IRI="#apartineCategorie"/>
+        <Class IRI="#Categorie"/>
+    </ObjectPropertyRange>
+    <ObjectPropertyRange>
+        <ObjectProperty IRI="#areCategorie"/>
+        <Class IRI="#Categorie"/>
+    </ObjectPropertyRange>
+    <ObjectPropertyRange>
+        <ObjectProperty IRI="#areContact"/>
+        <Class IRI="#Contact"/>
+    </ObjectPropertyRange>
+    <ObjectPropertyRange>
+        <ObjectProperty IRI="#areFurnizor"/>
+        <Class IRI="#Furnizor"/>
+    </ObjectPropertyRange>
+    <ObjectPropertyRange>
+        <ObjectProperty IRI="#areInventar"/>
+        <Class IRI="#Inventar"/>
+    </ObjectPropertyRange>
+    <ObjectPropertyRange>
+        <ObjectProperty IRI="#areMedicament"/>
+        <Class IRI="#Medicament"/>
+    </ObjectPropertyRange>
+    <ObjectPropertyRange>
+        <ObjectProperty IRI="#areStoc"/>
+        <Class IRI="#Stoc"/>
+    </ObjectPropertyRange>
+    <ObjectPropertyRange>
+        <ObjectProperty IRI="#contine"/>
+        <Class IRI="#MedicamentVerificat"/>
+    </ObjectPropertyRange>
+    <ObjectPropertyRange>
+        <ObjectProperty IRI="#esteProdusDe"/>
+        <Class IRI="#Furnizor"/>
+    </ObjectPropertyRange>
+    <ObjectPropertyRange>
+        <ObjectProperty IRI="#verificaMedicament"/>
+        <Class IRI="#Medicament"/>
+    </ObjectPropertyRange>
+    <DataPropertyDomain>
+        <DataProperty IRI="#adresa"/>
+        <Class IRI="#Contact"/>
+    </DataPropertyDomain>
+    <DataPropertyDomain>
+        <DataProperty IRI="#adresa"/>
+        <Class IRI="#Farmacie"/>
+    </DataPropertyDomain>
+    <DataPropertyDomain>
+        <DataProperty IRI="#cantitate"/>
+        <Class IRI="#Stoc"/>
+    </DataPropertyDomain>
+    <DataPropertyDomain>
+        <DataProperty IRI="#cantitate_fizica"/>
+        <Class IRI="#MedicamentVerificat"/>
+    </DataPropertyDomain>
+    <DataPropertyDomain>
+        <DataProperty IRI="#cantitate_sistem"/>
+        <Class IRI="#MedicamentVerificat"/>
+    </DataPropertyDomain>
+    <DataPropertyDomain>
+        <DataProperty IRI="#data"/>
+        <Class IRI="#Inventar"/>
+    </DataPropertyDomain>
+    <DataPropertyDomain>
+        <DataProperty IRI="#data_expirare"/>
+        <Class IRI="#Stoc"/>
+    </DataPropertyDomain>
+    <DataPropertyDomain>
+        <DataProperty IRI="#denumire"/>
+        <Class IRI="#Medicament"/>
+    </DataPropertyDomain>
+    <DataPropertyDomain>
+        <DataProperty IRI="#descriere"/>
+        <Class IRI="#Categorie"/>
+    </DataPropertyDomain>
+    <DataPropertyDomain>
+        <DataProperty IRI="#diferenta"/>
+        <Class IRI="#MedicamentVerificat"/>
+    </DataPropertyDomain>
+    <DataPropertyDomain>
+        <DataProperty IRI="#email"/>
+        <Class IRI="#Contact"/>
+    </DataPropertyDomain>
+    <DataPropertyDomain>
+        <DataProperty IRI="#forma_farmaceutica"/>
+        <Class IRI="#Medicament"/>
+    </DataPropertyDomain>
+    <DataPropertyDomain>
+        <DataProperty IRI="#id"/>
+        <Class IRI="#Categorie"/>
+    </DataPropertyDomain>
+    <DataPropertyDomain>
+        <DataProperty IRI="#id"/>
+        <Class IRI="#Furnizor"/>
+    </DataPropertyDomain>
+    <DataPropertyDomain>
+        <DataProperty IRI="#id"/>
+        <Class IRI="#Inventar"/>
+    </DataPropertyDomain>
+    <DataPropertyDomain>
+        <DataProperty IRI="#id"/>
+        <Class IRI="#Medicament"/>
+    </DataPropertyDomain>
+    <DataPropertyDomain>
+        <DataProperty IRI="#id"/>
+        <Class IRI="#MedicamentVerificat"/>
+    </DataPropertyDomain>
+    <DataPropertyDomain>
+        <DataProperty IRI="#lot"/>
+        <Class IRI="#Stoc"/>
+    </DataPropertyDomain>
+    <DataPropertyDomain>
+        <DataProperty IRI="#moneda"/>
+        <Class IRI="#Medicament"/>
+    </DataPropertyDomain>
+    <DataPropertyDomain>
+        <DataProperty IRI="#nume"/>
+        <Class IRI="#Categorie"/>
+    </DataPropertyDomain>
+    <DataPropertyDomain>
+        <DataProperty IRI="#nume"/>
+        <Class IRI="#Farmacie"/>
+    </DataPropertyDomain>
+    <DataPropertyDomain>
+        <DataProperty IRI="#nume"/>
+        <Class IRI="#Furnizor"/>
+    </DataPropertyDomain>
+    <DataPropertyDomain>
+        <DataProperty IRI="#observatii"/>
+        <Class IRI="#MedicamentVerificat"/>
+    </DataPropertyDomain>
+    <DataPropertyDomain>
+        <DataProperty IRI="#prescriptie_necesara"/>
+        <Class IRI="#Medicament"/>
+    </DataPropertyDomain>
+    <DataPropertyDomain>
+        <DataProperty IRI="#pret"/>
+        <Class IRI="#Medicament"/>
+    </DataPropertyDomain>
+    <DataPropertyDomain>
+        <DataProperty IRI="#producator"/>
+        <Class IRI="#Medicament"/>
+    </DataPropertyDomain>
+    <DataPropertyDomain>
+        <DataProperty IRI="#rating"/>
+        <Class IRI="#Furnizor"/>
+    </DataPropertyDomain>
+    <DataPropertyDomain>
+        <DataProperty IRI="#responsabil"/>
+        <Class IRI="#Inventar"/>
+    </DataPropertyDomain>
+    <DataPropertyDomain>
+        <DataProperty IRI="#restrictii"/>
+        <Class IRI="#Categorie"/>
+    </DataPropertyDomain>
+    <DataPropertyDomain>
+        <DataProperty IRI="#tara"/>
+        <Class IRI="#Furnizor"/>
+    </DataPropertyDomain>
+    <DataPropertyDomain>
+        <DataProperty IRI="#telefon"/>
+        <Class IRI="#Contact"/>
+    </DataPropertyDomain>
+    <DataPropertyRange>
+        <DataProperty IRI="#adresa"/>
+        <Datatype abbreviatedIRI="xsd:string"/>
+    </DataPropertyRange>
+    <DataPropertyRange>
+        <DataProperty IRI="#cantitate"/>
+        <Datatype abbreviatedIRI="xsd:integer"/>
+    </DataPropertyRange>
+    <DataPropertyRange>
+        <DataProperty IRI="#cantitate_fizica"/>
+        <Datatype abbreviatedIRI="xsd:integer"/>
+    </DataPropertyRange>
+    <DataPropertyRange>
+        <DataProperty IRI="#cantitate_sistem"/>
+        <Datatype abbreviatedIRI="xsd:integer"/>
+    </DataPropertyRange>
+    <DataPropertyRange>
+        <DataProperty IRI="#data"/>
+        <Datatype abbreviatedIRI="xsd:date"/>
+    </DataPropertyRange>
+    <DataPropertyRange>
+        <DataProperty IRI="#data_expirare"/>
+        <Datatype abbreviatedIRI="xsd:date"/>
+    </DataPropertyRange>
+    <DataPropertyRange>
+        <DataProperty IRI="#denumire"/>
+        <Datatype abbreviatedIRI="xsd:string"/>
+    </DataPropertyRange>
+    <DataPropertyRange>
+        <DataProperty IRI="#descriere"/>
+        <Datatype abbreviatedIRI="xsd:string"/>
+    </DataPropertyRange>
+    <DataPropertyRange>
+        <DataProperty IRI="#diferenta"/>
+        <Datatype abbreviatedIRI="xsd:integer"/>
+    </DataPropertyRange>
+    <DataPropertyRange>
+        <DataProperty IRI="#email"/>
+        <Datatype abbreviatedIRI="xsd:string"/>
+    </DataPropertyRange>
+    <DataPropertyRange>
+        <DataProperty IRI="#forma_farmaceutica"/>
+        <Datatype abbreviatedIRI="xsd:string"/>
+    </DataPropertyRange>
+    <DataPropertyRange>
+        <DataProperty IRI="#id"/>
+        <Datatype abbreviatedIRI="xsd:string"/>
+    </DataPropertyRange>
+    <DataPropertyRange>
+        <DataProperty IRI="#lot"/>
+        <Datatype abbreviatedIRI="xsd:string"/>
+    </DataPropertyRange>
+    <DataPropertyRange>
+        <DataProperty IRI="#moneda"/>
+        <Datatype abbreviatedIRI="xsd:string"/>
+    </DataPropertyRange>
+    <DataPropertyRange>
+        <DataProperty IRI="#nume"/>
+        <Datatype abbreviatedIRI="xsd:string"/>
+    </DataPropertyRange>
+    <DataPropertyRange>
+        <DataProperty IRI="#observatii"/>
+        <Datatype abbreviatedIRI="xsd:string"/>
+    </DataPropertyRange>
+    <DataPropertyRange>
+        <DataProperty IRI="#prescriptie_necesara"/>
+        <Datatype abbreviatedIRI="xsd:boolean"/>
+    </DataPropertyRange>
+    <DataPropertyRange>
+        <DataProperty IRI="#pret"/>
+        <Datatype abbreviatedIRI="xsd:decimal"/>
+    </DataPropertyRange>
+    <DataPropertyRange>
+        <DataProperty IRI="#producator"/>
+        <Datatype abbreviatedIRI="xsd:string"/>
+    </DataPropertyRange>
+    <DataPropertyRange>
+        <DataProperty IRI="#rating"/>
+        <Datatype abbreviatedIRI="xsd:decimal"/>
+    </DataPropertyRange>
+    <DataPropertyRange>
+        <DataProperty IRI="#responsabil"/>
+        <Datatype abbreviatedIRI="xsd:string"/>
+    </DataPropertyRange>
+    <DataPropertyRange>
+        <DataProperty IRI="#restrictii"/>
+        <Datatype abbreviatedIRI="xsd:string"/>
+    </DataPropertyRange>
+    <DataPropertyRange>
+        <DataProperty IRI="#tara"/>
+        <Datatype abbreviatedIRI="xsd:string"/>
+    </DataPropertyRange>
+    <DataPropertyRange>
+        <DataProperty IRI="#telefon"/>
+        <Datatype abbreviatedIRI="xsd:string"/>
+    </DataPropertyRange>
+    <AnnotationAssertion>
+        <AnnotationProperty abbreviatedIRI="rdfs:comment"/>
+        <IRI>#Categorie</IRI>
+        <Literal xml:lang="ro">Categorie de medicamente</Literal>
+    </AnnotationAssertion>
+    <AnnotationAssertion>
+        <AnnotationProperty abbreviatedIRI="rdfs:label"/>
+        <IRI>#Categorie</IRI>
+        <Literal xml:lang="ro">Categorie</Literal>
+    </AnnotationAssertion>
+    <AnnotationAssertion>
+        <AnnotationProperty abbreviatedIRI="rdfs:comment"/>
+        <IRI>#Contact</IRI>
+        <Literal xml:lang="ro">Informații de contact</Literal>
+    </AnnotationAssertion>
+    <AnnotationAssertion>
+        <AnnotationProperty abbreviatedIRI="rdfs:label"/>
+        <IRI>#Contact</IRI>
+        <Literal xml:lang="ro">Contact</Literal>
+    </AnnotationAssertion>
+    <AnnotationAssertion>
+        <AnnotationProperty abbreviatedIRI="rdfs:comment"/>
+        <IRI>#Farmacie</IRI>
+        <Literal xml:lang="ro">Entitate care reprezintă o farmacie</Literal>
+    </AnnotationAssertion>
+    <AnnotationAssertion>
+        <AnnotationProperty abbreviatedIRI="rdfs:label"/>
+        <IRI>#Farmacie</IRI>
+        <Literal xml:lang="ro">Farmacie</Literal>
+    </AnnotationAssertion>
+    <AnnotationAssertion>
+        <AnnotationProperty abbreviatedIRI="rdfs:comment"/>
+        <IRI>#Furnizor</IRI>
+        <Literal xml:lang="ro">Furnizor de medicamente</Literal>
+    </AnnotationAssertion>
+    <AnnotationAssertion>
+        <AnnotationProperty abbreviatedIRI="rdfs:label"/>
+        <IRI>#Furnizor</IRI>
+        <Literal xml:lang="ro">Furnizor</Literal>
+    </AnnotationAssertion>
+    <AnnotationAssertion>
+        <AnnotationProperty abbreviatedIRI="rdfs:comment"/>
+        <IRI>#Inventar</IRI>
+        <Literal xml:lang="ro">Proces de inventariere a medicamentelor</Literal>
+    </AnnotationAssertion>
+    <AnnotationAssertion>
+        <AnnotationProperty abbreviatedIRI="rdfs:label"/>
+        <IRI>#Inventar</IRI>
+        <Literal xml:lang="ro">Inventar</Literal>
+    </AnnotationAssertion>
+    <AnnotationAssertion>
+        <AnnotationProperty abbreviatedIRI="rdfs:comment"/>
+        <IRI>#Medicament</IRI>
+        <Literal xml:lang="ro">Medicament disponibil în farmacie</Literal>
+    </AnnotationAssertion>
+    <AnnotationAssertion>
+        <AnnotationProperty abbreviatedIRI="rdfs:label"/>
+        <IRI>#Medicament</IRI>
+        <Literal xml:lang="ro">Medicament</Literal>
+    </AnnotationAssertion>
+    <AnnotationAssertion>
+        <AnnotationProperty abbreviatedIRI="rdfs:comment"/>
+        <IRI>#MedicamentVerificat</IRI>
+        <Literal xml:lang="ro">Medicament verificat în timpul inventarierii</Literal>
+    </AnnotationAssertion>
+    <AnnotationAssertion>
+        <AnnotationProperty abbreviatedIRI="rdfs:label"/>
+        <IRI>#MedicamentVerificat</IRI>
+        <Literal xml:lang="ro">Medicament Verificat</Literal>
+    </AnnotationAssertion>
+    <AnnotationAssertion>
+        <AnnotationProperty abbreviatedIRI="rdfs:comment"/>
+        <IRI>#Stoc</IRI>
+        <Literal xml:lang="ro">Informații despre stocul unui medicament</Literal>
+    </AnnotationAssertion>
+    <AnnotationAssertion>
+        <AnnotationProperty abbreviatedIRI="rdfs:label"/>
+        <IRI>#Stoc</IRI>
+        <Literal xml:lang="ro">Stoc</Literal>
+    </AnnotationAssertion>
+</Ontology>
+
+
+
+<!-- Generated by the OWL API (version 4.5.29.2024-05-13T12:11:03Z) https://github.com/owlcs/owlapi -->
+

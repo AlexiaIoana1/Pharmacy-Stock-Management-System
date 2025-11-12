@@ -1,1 +1,0 @@
-# Pharmacy-Stock-Management-System
